@@ -7,7 +7,7 @@ categories: ["容器技术"]
 tags: ["volume", "网络"]
 draft: false
 series: ["Docker从入门到实战"]
-series_weight: 9
+series_weight: 11
 docs:
   - title: "docker volume"
     url: "https://docs.docker.com/reference/cli/docker/volume/"

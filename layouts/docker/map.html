@@ -30,7 +30,7 @@
     <header class="map-hero">
         <p class="course-kicker">📖 {{ $data.kicker }}</p>
         <h1 class="course-title">{{ .Title }}</h1>
-        <p class="course-sub">{{ .Description }}</p>
+        <p class="course-sub">{{ $data.subtitle | default .Description }}</p>
 
         <div class="map-stats">
             <div class="map-stat">

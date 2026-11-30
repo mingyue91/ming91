@@ -23,7 +23,7 @@
 │   └── docker/
 │       ├── curriculum.yaml    # 课程/测验/等级/徽章的唯一数据源
 │       ├── labs.yaml          # 12 关终端任务：命令验收 check + 三级提示
-│       ├── path.yaml          # 文章学习地图：5 阶段 + 篇目归类（guide/manual）
+│       ├── path.yaml          # 文章学习地图：6 阶段 + 17 篇归类（guide/manual）
 │       └── cards.yaml         # 36 张知识卡牌 + 卡包概率/保底/碎片
 ├── i18n/zh.toml               # 覆盖主题中文词条（新增 widget.series.title）
 ├── layouts/                   # 覆盖主题的模板（首页 / 404 / 卡片 / 侧边栏 / PDF 按钮 / 课程页）
@@ -56,10 +56,14 @@
 └── public/                    # 构建产物（gitignore）
 ```
 
-## 内容结构（24 篇，2026-05-17 ~ 2026-11-30）
+## 内容结构（28 篇，2026-05-17 ~ 2026-11-30）
 
 | 文件 | 日期 | 分类 | 标题 |
 |---|---|---|---|
+| `docker-troubleshooting.md` | 2026-11-30 | 容器技术 | 容器起不来怎么查：一套可复用的排障路径 |
+| `docker-compose-file.md` | 2026-11-30 | 容器技术 | Compose 文件怎么写：一份 compose.yaml 的完整语法拆解 |
+| `docker-network-modes.md` | 2026-11-30 | 容器技术 | Docker 网络模式：bridge、host、none、container 到底怎么选 |
+| `docker-image-layers.md` | 2026-11-30 | 容器技术 | Docker 镜像分层：为什么改一行代码，构建从 3 分钟变成 3 秒 |
 | `docker-project-structure.md` | 2026-11-30 | 容器技术 | Docker 项目入门：一个真实应用的项目结构与容器化思路 |
 | `aws-alb-intro.md` | 2026-07-27 | 云计算 | AWS ALB 入门：应用负载均衡器核心架构指南 |
 | `python-list-comprehension.md` | 2026-07-03 | 编程与工具 | Python 列表推导式详解 |
@@ -85,15 +89,15 @@
 | `aws-s3-policy-examples.md` | 2026-05-18 | 云计算 | Amazon S3 策略示例：从入门到进阶 |
 | `cloud-intro.md` | 2026-05-17 | 云计算 | 云计算入门 |
 
-统计：`云计算` 9 篇 ｜ `容器技术` 13 篇 ｜ `编程与工具` 2 篇
+统计：`云计算` 9 篇 ｜ `容器技术` 17 篇 ｜ `编程与工具` 2 篇
 
 两个系列（`series` 分类法 + `series_weight` 排序）：
-- `Docker从入门到实战` 13 篇：入门 → **项目结构** → 用户组权限 → Dockerfile 基础 → 指令详解 → 镜像 → 容器 → run 参数 → 存储网络 → 数据持久化 → Compose → MySQL 实战 → 进阶
+- `Docker从入门到实战` 17 篇：入门 → **项目结构** → 用户组权限 → Dockerfile 基础 → **镜像分层** → 指令速查 → 镜像命令 → 容器命令 → run 参数 → **网络模式** → 存储网络 → 数据持久化 → **Compose 语法** → Compose 命令 → MySQL 实战 → **排障方法论** → 进阶
 - `AWS从入门到实战` 9 篇：云计算入门 → 存储全景 → S3 → S3 策略 → IAM → IAM 策略 → 数据库 → ALB → 年度更新
 
-> 注意：课程 `/docker/` 目前仍是 12 关（`curriculum.yaml` 未收录 `docker-project-structure`），与系列 13 篇存在一篇之差；该文作为阅读篇存在，未配终端关卡，在学习地图里对应位置留空占位。
+> 注意：课程 `/docker/` 目前仍是 12 关（`curriculum.yaml` 未收录 `docker-project-structure` 及 4 篇新专题），与系列 17 篇存在篇数差；这些文章作为阅读篇存在，未配终端关卡，在学习地图里对应位置不留「练终端」按钮。
 >
-> 13 篇在阅读上分两类：**主线教程 7 篇**（1/2/3/4/10/12/13）与**参考手册 6 篇**（5 指令速查、6 镜像命令、7 容器命令、8 run 参数、9 存储网络、11 Compose 命令）。手册不要求顺读，`/docker/learn/` 与文章顶部目录都用虚线/「手册」标签弱化它们。
+> 17 篇在阅读上分两类：**主线教程 11 篇**（1/2/3/4/5/10/12/13/15/16/17）与**参考手册 6 篇**（6 指令速查、7 镜像命令、8 容器命令、9 run 参数、11 存储网络、14 Compose 命令）。手册不要求顺读，`/docker/learn/` 与文章顶部目录都用虚线/「手册」标签弱化它们。
 
 ## Front Matter 规范
 
@@ -151,9 +155,9 @@ draft: false
 | **Docker 学习路径**：12 关课程框架（章节、XP、等级、徽章、连击、自测），见下节 | `data/docker/curriculum.yaml`、`content/docker/*`、`layouts/docker/section.html`、`page.html`、`assets/ts/docker-course.ts`、`docker-state.ts` |
 | **终端实验室**：网页里的 Docker 模拟终端，敲命令达成目标才通关；任务自动打勾、三级提示、步数评分、星级 | `data/docker/labs.yaml`、`layouts/docker/page.html`、`assets/ts/docker-sim.ts`、`docker-lab.ts` |
 | **卡牌图鉴**：通关掉主题卡，2★+/满分开卡包，稀有度/保底/碎片合成，记忆闪卡复习 | `data/docker/cards.yaml`、`layouts/docker/cards.html`、`content/docker/cards.md`、`assets/ts/docker-cards.ts` |
-| **学习地图**：13 篇文章按 5 个阶段重排，教程走主线、6 篇参考手册虚化标记，标注时长与是否有终端关卡 | `data/docker/path.yaml`、`layouts/docker/map.html`、`content/docker/learn.md`、`assets/scss/docker-course.scss` |
+| **学习地图**：17 篇文章按 6 个阶段重排，教程走主线、6 篇参考手册虚化标记，标注阶段时长与是否有终端关卡 | `data/docker/path.yaml`、`layouts/docker/map.html`、`content/docker/learn.md`、`assets/scss/docker-course.scss` |
 | **文章系列目录**：文章顶部折叠卡显示全系列篇目、当前篇高亮（左侧色条）、手册标记、进度条 | `layouts/_partials/article/components/series.html`、`assets/scss/custom.scss` |
-| **官方文档外链**：13 篇 Docker 文章末尾「官方文档」卡片，每篇 2–4 条经核实的官方链接（标题 + 一句话说明 + URL，打印可见），数据写在 front matter `docs:`；无该字段的文章不渲染 | `layouts/_partials/article/components/docs.html`、各文章 front matter、`assets/scss/custom.scss` |
+| **官方文档外链**：17 篇 Docker 文章末尾「官方文档」卡片，共 53 条经核实的官方链接（标题 + 一句话说明 + URL，打印可见），数据写在 front matter `docs:`；无该字段的文章不渲染 | `layouts/_partials/article/components/docs.html`、各文章 front matter、`assets/scss/custom.scss` |
 | 定制样式（搜索框、分类胶囊、卡片 hover、PDF 按钮、打印样式、系列卡片、移动端适配） | `assets/scss/custom.scss`（1300+ 行） |
 
 主菜单（`hugo.toml`）：首页 `/`、Docker 学习 `/docker/`、归档 `/archives/`、关于 `/about/`，均带图标。
@@ -221,6 +225,7 @@ git add .; git commit -m "msg"; git push
 
 ## 更新记录
 
+- **2026-11-30（内容：补 4 篇专题）**：新增 `docker-image-layers.md`（镜像分层与构建缓存）、`docker-network-modes.md`（四种网络模式）、`docker-compose-file.md`（compose.yaml 语法）、`docker-troubleshooting.md`（容器排障方法论），补齐审计出的四大缺口；4 篇均带 `docs:` 官方外链（共 16 条，链接逐条核验：bridge/host 驱动页、`build/cache`、`compose-file/services`、`container logs|exec|inspect`）。系列扩到 17 篇，`path.yaml` 由 5 阶段改为 6 阶段（新增「网络与数据」「排障与进阶」），9 篇旧文 `series_weight` 顺延。
 - **2026-11-30（文章：官方文档链接）**：13 篇 Docker 文章末尾新增「官方文档」卡片，共 37 条外链，按篇目主题对应到 docs.docker.com / dev.mysql.com 的具体页面；每条含标题、一句话说明与完整 URL（便于打印/PDF）。全部链接逐条抓取验证过标题与内容，规避了 Docker 文档站改版后的失效路径（如 `get-started/docker-overview` 已 404）。数据存各篇 front matter `docs:`，模板 `_partials/article/components/docs.html`，无该字段的文章不渲染。
 - **2026-11-30（排版：阅读引导）**：新增 `/docker/learn/` 学习地图（`data/docker/path.yaml` 定义 5 阶段，13 篇按阶段重排，教程/手册双轨，标注时长与是否有终端关卡）；文章顶部「系列」卡从「上下篇」升级为可展开的完整篇目目录（当前篇左侧色条高亮 + `aria-current`、手册标签、进度条、跳地图入口），AWS 系列自动兼容无手册标记；课程首页 hero 加入学习地图入口。
 - **2026-11-30（内容：项目结构入门）**：新增 `docker-project-structure.md`（系列第 2 篇），从真实项目目录讲「为什么用 Docker + Dockerfile/.dockerignore/compose.yaml/.env 各管什么」，填补"只有概念、没有项目结构"的空档；原 11 篇 `series_weight` 顺延 +1。

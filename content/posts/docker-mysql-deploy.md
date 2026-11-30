@@ -7,7 +7,7 @@ categories: ["容器技术"]
 tags: ["mysql", "部署", "数据库"]
 draft: false
 series: ["Docker从入门到实战"]
-series_weight: 12
+series_weight: 15
 docs:
   - title: "MySQL：用 Docker 部署 Server 的基本步骤"
     url: "https://dev.mysql.com/doc/refman/8.4/en/docker-mysql-getting-started.html"

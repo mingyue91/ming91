@@ -7,7 +7,7 @@ categories: ["容器技术"]
 tags: ["compose", "编排"]
 draft: false
 series: ["Docker从入门到实战"]
-series_weight: 11
+series_weight: 14
 docs:
   - title: "docker compose"
     url: "https://docs.docker.com/reference/cli/docker/compose/"

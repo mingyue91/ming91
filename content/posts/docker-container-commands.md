@@ -7,7 +7,7 @@ categories: ["容器技术"]
 tags: ["容器", "生命周期"]
 draft: false
 series: ["Docker从入门到实战"]
-series_weight: 7
+series_weight: 8
 docs:
   - title: "docker container"
     url: "https://docs.docker.com/reference/cli/docker/container/"

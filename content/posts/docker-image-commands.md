@@ -7,7 +7,7 @@ categories: ["容器技术"]
 tags: ["镜像"]
 draft: false
 series: ["Docker从入门到实战"]
-series_weight: 6
+series_weight: 7
 docs:
   - title: "docker image"
     url: "https://docs.docker.com/reference/cli/docker/image/"
