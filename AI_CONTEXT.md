@@ -130,8 +130,8 @@ draft: false
 
 | 功能 | 相关文件 |
 |---|---|
-| **首页搜索框 + 分类 Tab**（分类由 `.Site.Taxonomies.categories` 自动生成） | `layouts/home.html`、`static/js/home-filter.js`、`assets/scss/custom.scss` |
-| 客户端筛选：分类 + 标题/摘要/标签关键词实时过滤，置顶优先，筛选时隐藏分页 | `static/js/home-filter.js` |
+| **首页搜索框**（置顶，无分类 Tab） | `layouts/home.html`、`static/js/home-filter.js`、`assets/scss/custom.scss` |
+| 客户端筛选：搜索框按标题/摘要/标签关键词实时过滤，搜索时隐藏分页 | `static/js/home-filter.js` |
 | **独立搜索页**（Hugo 输出 `search/index.json`，前端 `search.tsx` 检索） | `content/page/search/index.md`（`outputs: html + json`）、`layouts/page/search.html` |
 | **萌系 404** + 搜索框回退 | `layouts/404.html` |
 | 侧边栏覆盖（头像/菜单/主题切换/语言切换） | `layouts/_partials/sidebar/left.html` |
@@ -224,6 +224,8 @@ git add .; git commit -m "msg"; git push
 - 根目录孤立图片 `2abd9be97317adcd.webp`、Qoder 占位站点 `task-site/` 已于 2026-10-24 删除。
 
 ## 更新记录
+
+- **2026-11-30（排版：首页极简）**：首页中间栏只保留「搜索框 + Docker 学习路径」两块——搜索框置顶，删除 `category-tabs` 分类标签及其筛选逻辑（`home-filter.js` 只剩关键词过滤）；新增 `.home-main` 包裹层，绕过主题 `main.main` 的 `--section-separation` 大间距（原先三块之间各空约 100px），搜索框↔横幅 14px、横幅↔列表 22px；横幅压缩为一行紧凑入口，并修正字号（主题 `html` 为 `62.5%`，即 1rem = 10px，原 0.9rem/0.72rem 实际只有 9px/7.2px）。
 
 - **2026-11-30（内容：补 4 篇专题）**：新增 `docker-image-layers.md`（镜像分层与构建缓存）、`docker-network-modes.md`（四种网络模式）、`docker-compose-file.md`（compose.yaml 语法）、`docker-troubleshooting.md`（容器排障方法论），补齐审计出的四大缺口；4 篇均带 `docs:` 官方外链（共 16 条，链接逐条核验：bridge/host 驱动页、`build/cache`、`compose-file/services`、`container logs|exec|inspect`）。系列扩到 17 篇，`path.yaml` 由 5 阶段改为 6 阶段（新增「网络与数据」「排障与进阶」），9 篇旧文 `series_weight` 顺延。
 - **2026-11-30（文章：官方文档链接）**：13 篇 Docker 文章末尾新增「官方文档」卡片，共 37 条外链，按篇目主题对应到 docs.docker.com / dev.mysql.com 的具体页面；每条含标题、一句话说明与完整 URL（便于打印/PDF）。全部链接逐条抓取验证过标题与内容，规避了 Docker 文档站改版后的失效路径（如 `get-started/docker-overview` 已 404）。数据存各篇 front matter `docs:`，模板 `_partials/article/components/docs.html`，无该字段的文章不渲染。

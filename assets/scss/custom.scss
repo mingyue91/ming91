@@ -27,28 +27,21 @@
     }
 
     .search-box {
-        margin-top: 4px;
-        margin-bottom: 12px;
-
         #search-input {
             padding: 14px 12px;
-            font-size: 1rem;
+            font-size: 1.4rem;
         }
     }
+}
 
-    .category-tabs {
-        gap: 8px;
-        flex-wrap: nowrap;
-        overflow-x: auto;
-        -webkit-overflow-scrolling: touch;
-        padding-bottom: 4px;
+/* 首页主栏：搜索框置顶 + 一条课程入口，去掉分类标签与多余间距 */
+.home-main {
+    display: flex;
+    flex-direction: column;
 
-        .tab {
-            padding: 10px 18px;
-            font-size: 0.95rem;
-            white-space: nowrap;
-            flex-shrink: 0;
-        }
+    .search-box {
+        margin-top: 0;
+        margin-bottom: 14px;
     }
 }
 
@@ -56,7 +49,7 @@
     position: relative;
     display: flex;
     align-items: center;
-    margin-bottom: 20px;
+    margin-bottom: 14px;
     background: var(--card-background);
     border: 2px solid var(--card-separator-color);
     border-radius: 28px;
@@ -80,7 +73,7 @@
         border: none;
         background: transparent;
         padding: 16px 12px;
-        font-size: 1.1rem;
+        font-size: 1.5rem;
         font-family: inherit;
         color: var(--card-text-color-main);
         outline: none;
@@ -106,61 +99,8 @@
     }
 }
 
-.category-tabs {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-bottom: 28px;
-    align-items: center;
-
-    .tab {
-        padding: 12px 24px;
-        border: 2px solid var(--card-separator-color);
-        border-radius: 24px;
-        background: var(--card-background);
-        color: var(--card-text-color-secondary);
-        font-size: 1.05rem;
-        font-weight: 500;
-        cursor: pointer;
-        transition: all 0.2s;
-
-        &:hover {
-            border-color: var(--accent-color);
-            color: var(--accent-color);
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-        }
-
-        &.active {
-            background: var(--accent-color);
-            border-color: var(--accent-color);
-            color: var(--accent-color-text);
-        }
-    }
-
-
-}
-
-.category-filter-active .pagination {
-    display: none !important;
-}
-
 .article-list .card {
     transition: transform 0.25s ease, box-shadow 0.25s ease;
-
-    .category-filter-active &[data-pinned="true"] {
-        position: relative;
-
-        &::after {
-            content: "📌 置顶";
-            position: absolute;
-            top: 12px;
-            right: 16px;
-            font-size: 0.85rem;
-            color: var(--card-text-color-tertiary);
-            opacity: 0.7;
-        }
-    }
 
     &:hover {
         transform: translateY(-4px);
@@ -773,12 +713,11 @@ body {
         radial-gradient(1000px 820px at 62% 112%, rgba(52, 58, 108, 0.9) 0%, rgba(52, 58, 108, 0) 64%);
 }
 
-/* 中间板块：文章页正文、首页/列表卡片、分类标题卡、搜索框、分类胶囊、文内目录 */
+/* 中间板块：文章页正文、首页/列表卡片、分类标题卡、搜索框、文内目录 */
 .main-article,
 .article-list .card,
 .section-card,
 .search-box,
-.category-tabs .tab,
 .article-toc details {
     background: var(--glass-sheen), var(--glass-tint);
     -webkit-backdrop-filter: var(--glass-filter);
@@ -808,7 +747,6 @@ body {
     .article-list .card,
     .section-card,
     .search-box,
-    .category-tabs .tab,
     .article-toc details {
         background: #fff !important;
         -webkit-backdrop-filter: none !important;
@@ -831,7 +769,6 @@ body {
     .copyCodeButton,
     .article-nav,
     .widget,
-    .category-tabs,
     .search-box {
         display: none !important;
     }
