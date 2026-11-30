@@ -53,10 +53,11 @@
 └── public/                    # 构建产物（gitignore）
 ```
 
-## 内容结构（23 篇，2026-05-17 ~ 2026-07-27）
+## 内容结构（24 篇，2026-05-17 ~ 2026-11-30）
 
 | 文件 | 日期 | 分类 | 标题 |
 |---|---|---|---|
+| `docker-project-structure.md` | 2026-11-30 | 容器技术 | Docker 项目入门：一个真实应用的项目结构与容器化思路 |
 | `aws-alb-intro.md` | 2026-07-27 | 云计算 | AWS ALB 入门：应用负载均衡器核心架构指南 |
 | `python-list-comprehension.md` | 2026-07-03 | 编程与工具 | Python 列表推导式详解 |
 | `dockerfile-basics.md` | 2026-06-10 | 容器技术 | Dockerfile 基础概念、用法与扩展 |
@@ -81,11 +82,13 @@
 | `aws-s3-policy-examples.md` | 2026-05-18 | 云计算 | Amazon S3 策略示例：从入门到进阶 |
 | `cloud-intro.md` | 2026-05-17 | 云计算 | 云计算入门 |
 
-统计：`云计算` 9 篇 ｜ `容器技术` 12 篇 ｜ `编程与工具` 2 篇
+统计：`云计算` 9 篇 ｜ `容器技术` 13 篇 ｜ `编程与工具` 2 篇
 
 两个系列（`series` 分类法 + `series_weight` 排序）：
-- `Docker从入门到实战` 12 篇：入门 → 用户组权限 → Dockerfile 基础 → 指令详解 → 镜像 → 容器 → run 参数 → 存储网络 → 数据持久化 → Compose → MySQL 实战 → 进阶
+- `Docker从入门到实战` 13 篇：入门 → **项目结构** → 用户组权限 → Dockerfile 基础 → 指令详解 → 镜像 → 容器 → run 参数 → 存储网络 → 数据持久化 → Compose → MySQL 实战 → 进阶
 - `AWS从入门到实战` 9 篇：云计算入门 → 存储全景 → S3 → S3 策略 → IAM → IAM 策略 → 数据库 → ALB → 年度更新
+
+> 注意：课程 `/docker/` 目前仍是 12 关（`curriculum.yaml` 未收录 `docker-project-structure`），与系列 13 篇存在一篇之差；该文作为阅读篇存在，未配终端关卡。
 
 ## Front Matter 规范
 
@@ -208,6 +211,7 @@ git add .; git commit -m "msg"; git push
 
 ## 更新记录
 
+- **2026-11-30（内容：项目结构入门）**：新增 `docker-project-structure.md`（系列第 2 篇），从真实项目目录讲「为什么用 Docker + Dockerfile/.dockerignore/compose.yaml/.env 各管什么」，填补"只有概念、没有项目结构"的空档；原 11 篇 `series_weight` 顺延 +1。
 - **2026-11-23（终端闯关 + 卡牌图鉴）**：每关新增网页版 Docker 模拟终端（`docker-sim.ts`，支持镜像/容器/卷/网络/Compose 子集 + 权限演练），任务达成才能结算，按提示/步数评 1–3 星；新增 36 张知识卡牌、卡包掉落、稀有度保底、碎片合成与记忆闪卡图鉴页 `/docker/cards/`；徽章扩到 9 枚；保留自测速通路径。jsdom 集成测试覆盖终端通关、掉卡、开包、合成、闪卡、旧状态迁移。
 - **2026-11-22（Docker 学习路径）**：新增 `/docker/` 游戏化课程（12 关，Curriculum YAML + Content Adapter 自动建页，XP/等级/徽章/连击/自测全部前端 localStorage）；主菜单与首页横幅入口；站内搜索纳入课程页。
 - **2026-11-22（内容/模板优化）**：代码块增强（语言标签、行号、复制、折叠）；系列聚合页 `/series/` 与侧边栏 Widget；图片 AVIF/WebP `<picture>` + LQIP 占位；修复首页无标签文章 `delimit` 报错；`[markup.highlight]` 改为 class 输出。

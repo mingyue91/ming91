@@ -7,7 +7,7 @@ categories: ["容器技术"]
 tags: ["linux", "权限", "sudo"]
 draft: false
 series: ["Docker从入门到实战"]
-series_weight: 2
+series_weight: 3
 ---
 
 使用 Docker 时，每次执行 `docker` 命令都要加 `sudo`，非常不方便。根本原因是 Docker 守护进程默认以 root 权限运行，普通用户无权访问它的 Unix socket（`/var/run/docker.sock`）。

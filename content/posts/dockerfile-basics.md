@@ -7,7 +7,7 @@ categories: ["容器技术"]
 tags: ["dockerfile", "镜像"]
 draft: false
 series: ["Docker从入门到实战"]
-series_weight: 3
+series_weight: 4
 ---
 
 ## 基础概念

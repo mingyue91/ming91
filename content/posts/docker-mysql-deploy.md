@@ -7,7 +7,7 @@ categories: ["容器技术"]
 tags: ["mysql", "部署", "数据库"]
 draft: false
 series: ["Docker从入门到实战"]
-series_weight: 11
+series_weight: 12
 ---
 
 ## 为什么用 Docker 跑 MySQL？

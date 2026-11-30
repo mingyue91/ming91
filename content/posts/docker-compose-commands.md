@@ -7,7 +7,7 @@ categories: ["容器技术"]
 tags: ["compose", "编排"]
 draft: false
 series: ["Docker从入门到实战"]
-series_weight: 10
+series_weight: 11
 ---
 
 ## 概述

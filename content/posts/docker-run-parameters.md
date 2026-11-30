@@ -7,7 +7,7 @@ categories: ["容器技术"]
 tags: ["run", "参数", "mysql"]
 draft: false
 series: ["Docker从入门到实战"]
-series_weight: 7
+series_weight: 8
 ---
 
 ## 本文实例
