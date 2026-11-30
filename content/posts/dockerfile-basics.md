@@ -8,6 +8,16 @@ tags: ["dockerfile", "镜像"]
 draft: false
 series: ["Docker从入门到实战"]
 series_weight: 4
+docs:
+  - title: "Dockerfile reference"
+    url: "https://docs.docker.com/reference/dockerfile/"
+    desc: "FROM / RUN / COPY / CMD / ENTRYPOINT 等指令的语法与全部子选项"
+  - title: "Building best practices"
+    url: "https://docs.docker.com/build/building/best-practices/"
+    desc: "官方构建最佳实践：层缓存、镜像体积、多阶段构建与 .dockerignore"
+  - title: "How image layers and the build cache work"
+    url: "https://docs.docker.com/learn/content/how-image-layers-and-the-build-cache-work/"
+    desc: "分层与构建缓存的可视化讲解，解释「改一行代码为何重装依赖」"
 ---
 
 ## 基础概念

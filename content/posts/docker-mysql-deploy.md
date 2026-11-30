@@ -8,6 +8,16 @@ tags: ["mysql", "部署", "数据库"]
 draft: false
 series: ["Docker从入门到实战"]
 series_weight: 12
+docs:
+  - title: "MySQL：用 Docker 部署 Server 的基本步骤"
+    url: "https://dev.mysql.com/doc/refman/8.4/en/docker-mysql-getting-started.html"
+    desc: "MySQL 官方手册的 Docker 部署章节（示例用 Oracle 社区版镜像，环境变量与本文的 mysql:8.0 镜像略有差异）"
+  - title: "Volumes"
+    url: "https://docs.docker.com/engine/storage/volumes/"
+    desc: "数据持久化的官方说明，对应本文把 /var/lib/mysql 挂到命名卷的做法"
+  - title: "Compose file reference"
+    url: "https://docs.docker.com/reference/compose-file/"
+    desc: "用 compose.yaml 描述 MySQL 服务时，各字段的准确含义"
 ---
 
 ## 为什么用 Docker 跑 MySQL？

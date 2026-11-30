@@ -8,6 +8,19 @@ tags: ["compose", "网络"]
 draft: false
 series: ["Docker从入门到实战"]
 series_weight: 13
+docs:
+  - title: "Multi-stage builds"
+    url: "https://docs.docker.com/build/building/multi-stage/"
+    desc: "多阶段构建的语法与典型模式，对应本文「Dockerfile 优化」"
+  - title: "Resource constraints"
+    url: "https://docs.docker.com/engine/containers/resource_constraints/"
+    desc: "内存与 CPU 限制的完整参数表，对应本文「资源限制」"
+  - title: "Logging"
+    url: "https://docs.docker.com/engine/logging/"
+    desc: "日志驱动与轮转配置（max-size / max-file），对应本文「日志管理」"
+  - title: "Docker Engine security"
+    url: "https://docs.docker.com/engine/security/"
+    desc: "命名空间、cgroups、capabilities 与守护进程安全模型"
 ---
 
 如果你已经会用 `docker run`、`docker ps` 这些基础命令，但对 Docker 的理解还停留在"跑个容器"的阶段，这篇文章就是为你准备的。

@@ -8,6 +8,13 @@ tags: ["镜像"]
 draft: false
 series: ["Docker从入门到实战"]
 series_weight: 6
+docs:
+  - title: "docker image"
+    url: "https://docs.docker.com/reference/cli/docker/image/"
+    desc: "images / pull / push / tag / rmi / history / save / load 等子命令的官方参考"
+  - title: "Share your image on Docker Hub"
+    url: "https://docs.docker.com/learn/content/share-your-image-on-docker-hub/"
+    desc: "docker login → tag → push 的完整流程，以及镜像名中 registry / namespace / tag 的结构"
 ---
 
 ## 概述

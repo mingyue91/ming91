@@ -8,6 +8,13 @@ tags: ["容器", "生命周期"]
 draft: false
 series: ["Docker从入门到实战"]
 series_weight: 7
+docs:
+  - title: "docker container"
+    url: "https://docs.docker.com/reference/cli/docker/container/"
+    desc: "容器子命令总览：create / start / stop / rm / exec / logs / cp / commit 等"
+  - title: "docker container run"
+    url: "https://docs.docker.com/reference/cli/docker/container/run/"
+    desc: "run 的全部选项与示例，本文涉及的生命周期、日志、交互参数都在其中"
 ---
 
 ## 概述

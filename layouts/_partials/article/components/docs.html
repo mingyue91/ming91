@@ -1,0 +1,23 @@
+{{- with .Params.docs }}
+<section class="article-docs" aria-labelledby="article-docs-title">
+    <h2 class="article-docs-title" id="article-docs-title">
+        {{ partial "helper/icon" "link" }}
+        <span>官方文档</span>
+    </h2>
+    <p class="article-docs-intro">{{ default "以下为与本文对应的官方文档章节，细节与版本差异以官方为准。" $.Params.docs_note }}</p>
+    <ul class="article-docs-list">
+        {{- range . }}
+        <li class="article-docs-item">
+            <a class="article-docs-link" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+                <span class="article-docs-name">{{ .title }}</span>
+                <span class="article-docs-arrow" aria-hidden="true">↗</span>
+            </a>
+            {{- with .desc }}
+            <p class="article-docs-desc">{{ . }}</p>
+            {{- end }}
+            <span class="article-docs-url">{{ .url }}</span>
+        </li>
+        {{- end }}
+    </ul>
+</section>
+{{- end }}

@@ -30,6 +30,7 @@
 │   ├── docker/                # section.html（课程首页）、page.html（关卡页）、cards.html（卡牌图鉴）、map.html（学习地图）
 │   ├── _markup/               # render-codeblock（代码块增强）
 │   ├── _partials/article/components/series.html  # 文章顶部「系列目录」折叠卡
+│   ├── _partials/article/components/docs.html    # 文章末尾「官方文档」外链区块（读 front matter `docs`）
 │   └── _partials/docker/      # course-data / labs-data / cards-data（注入 JSON）
 ├── assets/
 │   ├── scss/custom.scss       # 1300+ 行定制样式（并 import docker-course.scss）
@@ -152,6 +153,7 @@ draft: false
 | **卡牌图鉴**：通关掉主题卡，2★+/满分开卡包，稀有度/保底/碎片合成，记忆闪卡复习 | `data/docker/cards.yaml`、`layouts/docker/cards.html`、`content/docker/cards.md`、`assets/ts/docker-cards.ts` |
 | **学习地图**：13 篇文章按 5 个阶段重排，教程走主线、6 篇参考手册虚化标记，标注时长与是否有终端关卡 | `data/docker/path.yaml`、`layouts/docker/map.html`、`content/docker/learn.md`、`assets/scss/docker-course.scss` |
 | **文章系列目录**：文章顶部折叠卡显示全系列篇目、当前篇高亮（左侧色条）、手册标记、进度条 | `layouts/_partials/article/components/series.html`、`assets/scss/custom.scss` |
+| **官方文档外链**：13 篇 Docker 文章末尾「官方文档」卡片，每篇 2–4 条经核实的官方链接（标题 + 一句话说明 + URL，打印可见），数据写在 front matter `docs:`；无该字段的文章不渲染 | `layouts/_partials/article/components/docs.html`、各文章 front matter、`assets/scss/custom.scss` |
 | 定制样式（搜索框、分类胶囊、卡片 hover、PDF 按钮、打印样式、系列卡片、移动端适配） | `assets/scss/custom.scss`（1300+ 行） |
 
 主菜单（`hugo.toml`）：首页 `/`、Docker 学习 `/docker/`、归档 `/archives/`、关于 `/about/`，均带图标。
@@ -168,6 +170,7 @@ draft: false
   - `data/docker/cards.yaml`：36 张知识卡（category、rarity、lesson、summary、command）+ 卡包权重/保底/碎片
   - `data/docker/path.yaml`：学习地图的阶段划分与篇目归属（`type: guide` 主线 / `type: manual` 手册）；文章顶部系列目录的「手册」标记也读这里，**加新文章时要同步这条**
 - **自动建页**：`content/docker/_content.gotmpl` 生成 `/docker/<lesson-id>/` 并计算上下关；**不要手建课程 md**。
+- **文章官方文档**：每篇 Docker 文章 front matter 用 `docs:` 列表维护外链（`title` / `url` / `desc`），渲染在正文末尾、footer 之前；新增文章时同步加，URL 必须是实际可访问的官方页面（docs.docker.com 已改版，`/get-started/` 现跳 `/learn/`，CLI 参考在 `/reference/cli/docker/`，Dockerfile 在 `/reference/dockerfile/`）。
 - **玩法规则**：
   - 主路径：在模拟终端完成任务 → 结算；速通路径：自测满分也能结算（但没有星级）
   - 星级：0 提示且步数 ≤ referenceSteps → ★★★；≤1 提示且步数 ≤ 2× → ★★☆；其余 ★☆☆
@@ -218,6 +221,7 @@ git add .; git commit -m "msg"; git push
 
 ## 更新记录
 
+- **2026-11-30（文章：官方文档链接）**：13 篇 Docker 文章末尾新增「官方文档」卡片，共 37 条外链，按篇目主题对应到 docs.docker.com / dev.mysql.com 的具体页面；每条含标题、一句话说明与完整 URL（便于打印/PDF）。全部链接逐条抓取验证过标题与内容，规避了 Docker 文档站改版后的失效路径（如 `get-started/docker-overview` 已 404）。数据存各篇 front matter `docs:`，模板 `_partials/article/components/docs.html`，无该字段的文章不渲染。
 - **2026-11-30（排版：阅读引导）**：新增 `/docker/learn/` 学习地图（`data/docker/path.yaml` 定义 5 阶段，13 篇按阶段重排，教程/手册双轨，标注时长与是否有终端关卡）；文章顶部「系列」卡从「上下篇」升级为可展开的完整篇目目录（当前篇左侧色条高亮 + `aria-current`、手册标签、进度条、跳地图入口），AWS 系列自动兼容无手册标记；课程首页 hero 加入学习地图入口。
 - **2026-11-30（内容：项目结构入门）**：新增 `docker-project-structure.md`（系列第 2 篇），从真实项目目录讲「为什么用 Docker + Dockerfile/.dockerignore/compose.yaml/.env 各管什么」，填补"只有概念、没有项目结构"的空档；原 11 篇 `series_weight` 顺延 +1。
 - **2026-11-23（终端闯关 + 卡牌图鉴）**：每关新增网页版 Docker 模拟终端（`docker-sim.ts`，支持镜像/容器/卷/网络/Compose 子集 + 权限演练），任务达成才能结算，按提示/步数评 1–3 星；新增 36 张知识卡牌、卡包掉落、稀有度保底、碎片合成与记忆闪卡图鉴页 `/docker/cards/`；徽章扩到 9 枚；保留自测速通路径。jsdom 集成测试覆盖终端通关、掉卡、开包、合成、闪卡、旧状态迁移。

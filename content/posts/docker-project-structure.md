@@ -8,6 +8,16 @@ tags: ["项目结构", "dockerfile", "compose"]
 series: ["Docker从入门到实战"]
 series_weight: 2
 draft: false
+docs:
+  - title: "Build context"
+    url: "https://docs.docker.com/build/building/context/"
+    desc: "构建上下文与 .dockerignore 的作用范围、glob 匹配规则和 ! 例外写法"
+  - title: "Dockerfile reference"
+    url: "https://docs.docker.com/reference/dockerfile/"
+    desc: "Dockerfile 的格式、解析器指令，以及全部构建指令的官方定义"
+  - title: "Run a multi-container app with Compose"
+    url: "https://docs.docker.com/learn/content/run-a-multi-container-app-with-compose/"
+    desc: "把「手敲一长串参数」收敛成一个 compose.yaml 的官方实操"
 ---
 
 学 Docker 最容易走偏的方式，是一上来就背命令：`docker run -d -p`、`docker build -t`……背完发现，真拿到一个项目，还是不知道该把 Dockerfile 放哪、要不要写 `.dockerignore`、`.env` 该不该进镜像。

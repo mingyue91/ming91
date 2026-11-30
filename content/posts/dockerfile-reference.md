@@ -8,6 +8,13 @@ tags: ["dockerfile", "镜像"]
 draft: false
 series: ["Docker从入门到实战"]
 series_weight: 5
+docs:
+  - title: "Dockerfile reference"
+    url: "https://docs.docker.com/reference/dockerfile/"
+    desc: "本文逐条讲解的指令，均以该页为权威定义（含 HEALTHCHECK、ONBUILD、SHELL、STOPSIGNAL）"
+  - title: "Building best practices"
+    url: "https://docs.docker.com/build/building/best-practices/"
+    desc: "指令怎么组合才合理：层顺序、多阶段构建、缩小构建上下文"
 ---
 
 ## 概述

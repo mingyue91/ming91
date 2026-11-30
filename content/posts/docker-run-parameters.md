@@ -8,6 +8,16 @@ tags: ["run", "参数", "mysql"]
 draft: false
 series: ["Docker从入门到实战"]
 series_weight: 8
+docs:
+  - title: "docker container run"
+    url: "https://docs.docker.com/reference/cli/docker/container/run/"
+    desc: "run 全部参数（-d / -p / -v / -e / --restart / --cap-add 等）的官方定义与示例"
+  - title: "Resource constraints"
+    url: "https://docs.docker.com/engine/containers/resource_constraints/"
+    desc: "--memory / --memory-swap / --cpus / --cpu-shares 的取值规则与 OOM 行为"
+  - title: "Networking overview"
+    url: "https://docs.docker.com/engine/network/"
+    desc: "容器网络与端口发布原理，对应本文 --network 与 -p 相关参数"
 ---
 
 ## 本文实例

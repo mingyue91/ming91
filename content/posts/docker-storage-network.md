@@ -8,6 +8,19 @@ tags: ["volume", "网络"]
 draft: false
 series: ["Docker从入门到实战"]
 series_weight: 9
+docs:
+  - title: "docker volume"
+    url: "https://docs.docker.com/reference/cli/docker/volume/"
+    desc: "volume create / ls / inspect / rm / prune 的官方参考"
+  - title: "docker network"
+    url: "https://docs.docker.com/reference/cli/docker/network/"
+    desc: "network create / connect / disconnect / rm / prune 的官方参考"
+  - title: "Networking overview"
+    url: "https://docs.docker.com/engine/network/"
+    desc: "bridge / host / overlay 等驱动的区别、内嵌 DNS 与端口发布机制"
+  - title: "docker system"
+    url: "https://docs.docker.com/reference/cli/docker/system/"
+    desc: "system df / prune / events / info 的官方说明，对应本文的清理与排查部分"
 ---
 
 ## 概述

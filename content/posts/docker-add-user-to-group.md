@@ -8,6 +8,13 @@ tags: ["linux", "权限", "sudo"]
 draft: false
 series: ["Docker从入门到实战"]
 series_weight: 3
+docs:
+  - title: "Linux post-install steps"
+    url: "https://docs.docker.com/engine/install/linux-postinstall/"
+    desc: "官方「以非 root 用户管理 Docker」一节：docker 组、newgrp 与 rootless 模式"
+  - title: "Docker Engine security"
+    url: "https://docs.docker.com/engine/security/"
+    desc: "为什么 docker 组等价于 root 权限，以及守护进程的攻击面"
 ---
 
 使用 Docker 时，每次执行 `docker` 命令都要加 `sudo`，非常不方便。根本原因是 Docker 守护进程默认以 root 权限运行，普通用户无权访问它的 Unix socket（`/var/run/docker.sock`）。

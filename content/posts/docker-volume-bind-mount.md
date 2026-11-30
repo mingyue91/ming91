@@ -8,6 +8,16 @@ tags: ["volume", "bind-mount", "数据持久化"]
 draft: false
 series: ["Docker从入门到实战"]
 series_weight: 10
+docs:
+  - title: "Volumes"
+    url: "https://docs.docker.com/engine/storage/volumes/"
+    desc: "命名卷的创建、挂载与备份，--mount 和 -v 两种写法"
+  - title: "Bind mounts"
+    url: "https://docs.docker.com/engine/storage/bind-mounts/"
+    desc: "绑定挂载的语法、只读挂载，以及源路径不存在时 -v 与 --mount 的行为差异"
+  - title: "Keep data with volumes and bind mounts"
+    url: "https://docs.docker.com/learn/content/keep-data-with-volumes-and-bind-mounts/"
+    desc: "官方实操：让数据在容器重建后存活，并说明两种方式各自适合什么场景"
 ---
 
 ## 实验目标

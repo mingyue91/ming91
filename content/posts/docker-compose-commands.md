@@ -8,6 +8,16 @@ tags: ["compose", "编排"]
 draft: false
 series: ["Docker从入门到实战"]
 series_weight: 11
+docs:
+  - title: "docker compose"
+    url: "https://docs.docker.com/reference/cli/docker/compose/"
+    desc: "up / down / ps / logs / exec / config 等全部子命令的官方参考"
+  - title: "Compose file reference"
+    url: "https://docs.docker.com/reference/compose-file/"
+    desc: "compose.yaml 的完整规范：services / networks / volumes / depends_on / healthcheck"
+  - title: "Docker Compose overview"
+    url: "https://docs.docker.com/compose/"
+    desc: "Compose 的定位与典型用法，适合先建立整体认识"
 ---
 
 ## 概述

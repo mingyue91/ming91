@@ -8,6 +8,16 @@ tags: ["容器"]
 draft: false
 series: ["Docker从入门到实战"]
 series_weight: 1
+docs:
+  - title: "What is a container?"
+    url: "https://docs.docker.com/learn/content/what-is-a-container/"
+    desc: "容器与镜像的定义、和虚拟机的区别，以及 registry / repository / tag 的关系"
+  - title: "Install Docker Engine"
+    url: "https://docs.docker.com/engine/install/"
+    desc: "各发行版与 Windows / macOS 的官方安装步骤，对应本文「安装 Docker」一节"
+  - title: "Run your first container"
+    url: "https://docs.docker.com/learn/content/run-your-first-container/"
+    desc: "从 docker run 到端口发布、exec 进容器、清理，官方版的首个容器完整流程"
 ---
 
 ## 为什么需要 Docker？
