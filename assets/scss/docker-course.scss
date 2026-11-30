@@ -1824,3 +1824,350 @@
         display: none !important;
     }
 }
+
+/* ---------------- 学习地图（按阶段组织的文章路径） ---------------- */
+
+.docker-map {
+    max-width: 980px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.map-hero {
+    padding: 26px 28px;
+    border-radius: 16px;
+    background: var(--card-background);
+    border: 1px solid var(--card-separator-color);
+
+    .course-title {
+        margin: 6px 0 10px;
+    }
+
+    .course-sub {
+        margin: 0;
+        color: var(--card-text-color-secondary);
+        line-height: 1.75;
+    }
+}
+
+.map-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 20px 0 18px;
+}
+
+.map-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+
+    strong {
+        font-size: 1.5rem;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+        color: var(--accent-color);
+    }
+
+    span {
+        font-size: 0.8rem;
+        color: var(--card-text-color-secondary);
+    }
+}
+
+.map-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+}
+
+.map-practice {
+    font-size: 0.9rem;
+    color: var(--accent-color);
+    text-decoration: none;
+
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+.map-intro {
+    margin: 0;
+    padding: 16px 20px;
+    border-left: 3px solid var(--accent-color);
+    border-radius: 8px;
+    background: color-mix(in srgb, var(--accent-color) 6%, transparent);
+    color: var(--card-text-color-secondary);
+    font-size: 0.92rem;
+    line-height: 1.85;
+}
+
+.map-stages {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.map-stage {
+    border: 1px solid var(--card-separator-color);
+    border-radius: 14px;
+    background: var(--card-background);
+    overflow: hidden;
+}
+
+.stage-head {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 18px 20px 14px;
+    border-bottom: 1px solid var(--card-separator-color);
+}
+
+.stage-no {
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--accent-color) 14%, transparent);
+    color: var(--accent-color);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.stage-copy {
+    flex: 1;
+    min-width: 0;
+}
+
+.stage-title {
+    margin: 0 0 4px;
+    font-size: 1.02rem;
+    font-weight: 600;
+}
+
+.stage-goal {
+    margin: 0;
+    font-size: 0.86rem;
+    line-height: 1.7;
+    color: var(--card-text-color-secondary);
+}
+
+.stage-time {
+    flex: none;
+    padding-top: 4px;
+    font-size: 0.78rem;
+    color: var(--card-text-color-tertiary);
+}
+
+.stage-items {
+    list-style: none;
+    margin: 0;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.stage-item {
+    border-radius: 10px;
+
+    &.is-manual {
+        .item-title {
+            color: var(--card-text-color-secondary);
+            font-weight: 400;
+        }
+    }
+}
+
+.item-row {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding-right: 8px;
+    border-radius: 10px;
+    transition: background 0.18s ease;
+
+    &:hover {
+        background: color-mix(in srgb, var(--accent-color) 7%, transparent);
+    }
+}
+
+.item-main {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 14px;
+    border-radius: 10px;
+    color: var(--card-text-color-main);
+    text-decoration: none;
+
+    &:hover {
+        .item-title {
+            color: var(--accent-color);
+        }
+
+        .item-arrow {
+            transform: translateX(3px);
+            color: var(--accent-color);
+        }
+    }
+}
+
+.item-lab {
+    flex: none;
+    box-sizing: border-box;
+    width: 82px;
+    padding: 4px 0;
+    border: 1px solid color-mix(in srgb, var(--accent-color) 32%, transparent);
+    border-radius: 99px;
+    font-size: 0.74rem;
+    line-height: 1.6;
+    text-align: center;
+    white-space: nowrap;
+    color: var(--accent-color);
+    text-decoration: none;
+
+    &:hover {
+        background: color-mix(in srgb, var(--accent-color) 10%, transparent);
+    }
+
+    &--empty {
+        border-color: transparent;
+        pointer-events: none;
+    }
+}
+
+.item-body {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.item-head {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.item-title {
+    font-size: 0.92rem;
+    font-weight: 500;
+    transition: color 0.18s ease;
+}
+
+.item-tag {
+    flex: none;
+    padding: 0 6px;
+    border: 1px dashed var(--card-separator-color);
+    border-radius: 4px;
+    font-size: 0.68rem;
+    line-height: 1.65;
+    color: var(--card-text-color-tertiary);
+}
+
+.item-note {
+    font-size: 0.82rem;
+    line-height: 1.6;
+    color: var(--card-text-color-secondary);
+}
+
+.item-arrow {
+    flex: none;
+    font-size: 0.9rem;
+    color: var(--card-text-color-tertiary);
+    transition: transform 0.18s ease, color 0.18s ease;
+}
+
+.map-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--card-text-color-secondary);
+}
+
+.legend-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.map-outro {
+    padding: 20px 22px;
+    border: 1px solid var(--card-separator-color);
+    border-radius: 14px;
+    background: color-mix(in srgb, var(--accent-color) 5%, transparent);
+
+    h2 {
+        margin: 0 0 8px;
+        font-size: 1rem;
+        font-weight: 600;
+    }
+
+    p {
+        margin: 0;
+        font-size: 0.88rem;
+        line-height: 1.8;
+        color: var(--card-text-color-secondary);
+    }
+}
+
+@media (max-width: 767px) {
+    .map-hero {
+        padding: 20px 18px;
+    }
+
+    .map-stats {
+        gap: 20px;
+    }
+
+    .stage-head {
+        flex-wrap: wrap;
+        padding: 16px 16px 12px;
+    }
+
+    .stage-time {
+        width: 100%;
+        padding-top: 0;
+        padding-left: 42px;
+    }
+
+    .stage-items {
+        padding: 6px;
+    }
+
+    .item-main {
+        padding: 10px 12px;
+    }
+
+    .item-lab {
+        width: 66px;
+        font-size: 0.7rem;
+    }
+}
+
+.course-map-link {
+    font-size: 0.86rem;
+    color: var(--accent-color);
+    text-decoration: none;
+
+    &:hover {
+        text-decoration: underline;
+    }
+}
+

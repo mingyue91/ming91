@@ -11,6 +11,17 @@
 {{- if and (ge $idx 0) (gt $total 1) -}}
 {{- $termPage := "" -}}
 {{- with .GetTerms "series" -}}{{- $termPage = index . 0 -}}{{- end -}}
+
+{{- /* 手册类篇目：来自 data/docker/path.yaml，用于在目录里标记「手册」 */ -}}
+{{- $manualPosts := slice -}}
+{{- with hugo.Data.docker.path -}}
+    {{- range .stages -}}
+        {{- range .items -}}
+            {{- if eq .type "manual" -}}{{- $manualPosts = $manualPosts | append .post -}}{{- end -}}
+        {{- end -}}
+    {{- end -}}
+{{- end -}}
+{{- $pct := div (mul (add $idx 1) 100) $total -}}
 <div class="series-box">
     <div class="series-head">
         <span class="series-badge">系列</span>
@@ -21,6 +32,39 @@
         {{- end -}}
         <span class="series-progress">第 {{ add $idx 1 }} / {{ $total }} 篇</span>
     </div>
+
+    <div class="series-bar" aria-hidden="true">
+        <span class="series-bar-fill" style="width: {{ $pct }}%"></span>
+    </div>
+
+    <details class="series-toc">
+        <summary class="series-toc-summary">
+            <span class="series-toc-icon" aria-hidden="true">{{ partial "helper/icon" "archives" }}</span>
+            <span class="series-toc-label">系列目录</span>
+            <span class="series-toc-count">{{ $total }} 篇</span>
+            <span class="series-toc-chevron" aria-hidden="true"></span>
+        </summary>
+        <ol class="series-toc-list">
+            {{- range $i, $p := $pages }}
+            {{- $isCurrent := eq $i $idx -}}
+            {{- $slug := "" -}}
+            {{- with $p.File -}}{{- $slug = .ContentBaseName -}}{{- end }}
+            <li class="series-toc-item{{ if $isCurrent }} is-current{{ end }}">
+                <a href="{{ $p.RelPermalink }}"{{ if $isCurrent }} aria-current="page"{{ end }}>
+                    <span class="series-toc-idx">{{ add $i 1 }}</span>
+                    <span class="series-toc-name">{{ $p.Title }}</span>
+                    {{- if in $manualPosts $slug }}<span class="series-toc-tag">手册</span>{{ end }}
+                </a>
+            </li>
+            {{- end }}
+        </ol>
+        {{- if eq $name "Docker从入门到实战" }}
+        <p class="series-toc-foot">
+            <a href="{{ "docker/learn/" | relURL }}">按阶段划分的学习地图 →</a>
+        </p>
+        {{- end }}
+    </details>
+
     <nav class="series-nav">
         {{- if gt $idx 0 -}}
             {{- with (index $pages (sub $idx 1)) -}}

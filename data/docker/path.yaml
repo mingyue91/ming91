@@ -1,0 +1,86 @@
+# Docker 文章学习地图：把 13 篇文章按「阶段」组织
+# 供 /docker/learn/ 页面与文章顶部系列目录共用（layouts/docker/map.html、article/components/series.html）
+# type: guide = 主线必读教程；manual = 参考手册，用到再查
+
+title: "Docker 学习地图"
+kicker: "按顺序读 · 少走弯路"
+subtitle: "13 篇文章拆成 5 个阶段。教程顺着读，手册用到再查——不确定从哪开始，跟着这条线走就行。"
+intro: "很多人学 Docker 卡住，不是命令不会，而是不知道先读哪篇、哪些其实可以先跳过。下面这条线把 13 篇排成了一条能走通的路：每个阶段先给目标，再列篇目。带「手册」标记的是速查文档，不用背，写到那一步翻一下就行。"
+
+legend_guide: "主线必读"
+legend_manual: "参考手册 · 用到再查"
+legend_lab: "有配套模拟终端关卡，可边读边敲"
+manual_note: "带手册标记的 6 篇不需要按顺序读完，它们更像字典：写 Dockerfile、查参数、排查网络时再来翻。"
+
+outro_title: "走完这 13 篇之后"
+outro: "你已经能独立把应用容器化、用 Compose 组织多服务、并按需挂载数据与网络。下一步是 Kubernetes：Pod、Deployment、Service 的抽象层级比 Docker 高一层，但在敲下第一个 kubectl 之前，建议先把这里的阶段四踏实走完——K8s 里的很多概念（镜像、卷、端口发布）都是从这里长出来的。"
+
+stages:
+  - id: "s1"
+    title: "阶段一 · 起步"
+    goal: "先建立直觉：Docker 解决什么问题，一个真实项目为什么会长成那样，装完之后第一件事做什么。"
+    minutes: 40
+    items:
+      - post: "docker-intro"
+        type: "guide"
+        note: "镜像、容器、仓库到底谁是谁，用一个类比串起来"
+      - post: "docker-project-structure"
+        type: "guide"
+        note: "从真实项目的目录结构看，那几个文件为什么存在"
+      - post: "docker-add-user-to-group"
+        type: "guide"
+        note: "装完必做：解决每次都要 sudo 的别扭"
+
+  - id: "s2"
+    title: "阶段二 · 构建镜像"
+    goal: "理解镜像是怎么一层层「炼」出来的，能自己写出一个可用的 Dockerfile。"
+    minutes: 50
+    items:
+      - post: "dockerfile-basics"
+        type: "guide"
+        note: "分层原理、常用指令、构建缓存与最佳实践"
+      - post: "dockerfile-reference"
+        type: "manual"
+        note: "17 个指令的完整参考，写 Dockerfile 时对照查"
+
+  - id: "s3"
+    title: "阶段三 · 命令体系"
+    goal: "把镜像、容器、运行时参数、存储与网络四套命令过一遍。这四篇是手册性质，边用边查即可。"
+    minutes: 60
+    items:
+      - post: "docker-image-commands"
+        type: "manual"
+        note: "images / pull / tag / rmi 等镜像子命令清单"
+      - post: "docker-container-commands"
+        type: "manual"
+        note: "create / run / exec / logs 等容器子命令清单"
+      - post: "docker-run-parameters"
+        type: "manual"
+        note: "按场景查启动参数，配完整生产示例与速查表"
+      - post: "docker-storage-network"
+        type: "manual"
+        note: "volume / network / system 三套子命令"
+
+  - id: "s4"
+    title: "阶段四 · 编排与实战"
+    goal: "让数据活过容器重启，让多个服务一起跑起来，最后完整部署一个真实数据库。"
+    minutes: 70
+    items:
+      - post: "docker-volume-bind-mount"
+        type: "guide"
+        note: "一次实验分清命名卷与绑定挂载"
+      - post: "docker-compose-commands"
+        type: "manual"
+        note: "Compose 子命令参考，写 compose.yaml 时查"
+      - post: "docker-mysql-deploy"
+        type: "guide"
+        note: "把前面学的全串起来，部署一个真数据库"
+
+  - id: "s5"
+    title: "阶段五 · 进阶"
+    goal: "知道接下来该补什么：镜像瘦身、健康检查、资源限制、日志与清理。"
+    minutes: 30
+    items:
+      - post: "docker-advanced-usage"
+        type: "guide"
+        note: "入门之后该学什么的路线图"

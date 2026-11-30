@@ -17,17 +17,19 @@
 ├── hugo.toml                  # 站点配置：菜单、侧边栏、组件、分类法、高亮、图片处理
 ├── content/
 │   ├── posts/                 # 23 篇文章
-│   ├── docker/                # Docker 学习路径：_index.md + cards.md + _content.gotmpl（自动生成课程页）
+│   ├── docker/                # Docker 学习路径：_index.md + cards.md + learn.md + _content.gotmpl（自动生成课程页）
 │   └── page/                  # 独立页：search（html+json）/ archives（按年归档）/ about
 ├── data/
 │   └── docker/
 │       ├── curriculum.yaml    # 课程/测验/等级/徽章的唯一数据源
 │       ├── labs.yaml          # 12 关终端任务：命令验收 check + 三级提示
+│       ├── path.yaml          # 文章学习地图：5 阶段 + 篇目归类（guide/manual）
 │       └── cards.yaml         # 36 张知识卡牌 + 卡包概率/保底/碎片
 ├── i18n/zh.toml               # 覆盖主题中文词条（新增 widget.series.title）
 ├── layouts/                   # 覆盖主题的模板（首页 / 404 / 卡片 / 侧边栏 / PDF 按钮 / 课程页）
-│   ├── docker/                # section.html（课程首页）、page.html（关卡页）、cards.html（卡牌图鉴）
+│   ├── docker/                # section.html（课程首页）、page.html（关卡页）、cards.html（卡牌图鉴）、map.html（学习地图）
 │   ├── _markup/               # render-codeblock（代码块增强）
+│   ├── _partials/article/components/series.html  # 文章顶部「系列目录」折叠卡
 │   └── _partials/docker/      # course-data / labs-data / cards-data（注入 JSON）
 ├── assets/
 │   ├── scss/custom.scss       # 1300+ 行定制样式（并 import docker-course.scss）
@@ -88,7 +90,9 @@
 - `Docker从入门到实战` 13 篇：入门 → **项目结构** → 用户组权限 → Dockerfile 基础 → 指令详解 → 镜像 → 容器 → run 参数 → 存储网络 → 数据持久化 → Compose → MySQL 实战 → 进阶
 - `AWS从入门到实战` 9 篇：云计算入门 → 存储全景 → S3 → S3 策略 → IAM → IAM 策略 → 数据库 → ALB → 年度更新
 
-> 注意：课程 `/docker/` 目前仍是 12 关（`curriculum.yaml` 未收录 `docker-project-structure`），与系列 13 篇存在一篇之差；该文作为阅读篇存在，未配终端关卡。
+> 注意：课程 `/docker/` 目前仍是 12 关（`curriculum.yaml` 未收录 `docker-project-structure`），与系列 13 篇存在一篇之差；该文作为阅读篇存在，未配终端关卡，在学习地图里对应位置留空占位。
+>
+> 13 篇在阅读上分两类：**主线教程 7 篇**（1/2/3/4/10/12/13）与**参考手册 6 篇**（5 指令速查、6 镜像命令、7 容器命令、8 run 参数、9 存储网络、11 Compose 命令）。手册不要求顺读，`/docker/learn/` 与文章顶部目录都用虚线/「手册」标签弱化它们。
 
 ## Front Matter 规范
 
@@ -146,6 +150,8 @@ draft: false
 | **Docker 学习路径**：12 关课程框架（章节、XP、等级、徽章、连击、自测），见下节 | `data/docker/curriculum.yaml`、`content/docker/*`、`layouts/docker/section.html`、`page.html`、`assets/ts/docker-course.ts`、`docker-state.ts` |
 | **终端实验室**：网页里的 Docker 模拟终端，敲命令达成目标才通关；任务自动打勾、三级提示、步数评分、星级 | `data/docker/labs.yaml`、`layouts/docker/page.html`、`assets/ts/docker-sim.ts`、`docker-lab.ts` |
 | **卡牌图鉴**：通关掉主题卡，2★+/满分开卡包，稀有度/保底/碎片合成，记忆闪卡复习 | `data/docker/cards.yaml`、`layouts/docker/cards.html`、`content/docker/cards.md`、`assets/ts/docker-cards.ts` |
+| **学习地图**：13 篇文章按 5 个阶段重排，教程走主线、6 篇参考手册虚化标记，标注时长与是否有终端关卡 | `data/docker/path.yaml`、`layouts/docker/map.html`、`content/docker/learn.md`、`assets/scss/docker-course.scss` |
+| **文章系列目录**：文章顶部折叠卡显示全系列篇目、当前篇高亮（左侧色条）、手册标记、进度条 | `layouts/_partials/article/components/series.html`、`assets/scss/custom.scss` |
 | 定制样式（搜索框、分类胶囊、卡片 hover、PDF 按钮、打印样式、系列卡片、移动端适配） | `assets/scss/custom.scss`（1300+ 行） |
 
 主菜单（`hugo.toml`）：首页 `/`、Docker 学习 `/docker/`、归档 `/archives/`、关于 `/about/`，均带图标。
@@ -155,11 +161,12 @@ draft: false
 
 ## Docker 学习路径（课程 + 终端 + 卡牌）
 
-- **入口**：`/docker/`（主菜单 + 首页顶部横幅）；卡牌图鉴在 `/docker/cards/`。课程页负责「导读 + 实战终端 + 自测」，正文仍留在 `/posts/<slug>/`，两套 URL 互不冲突。
+- **入口**：`/docker/`（主菜单 + 首页顶部横幅）负责「导读 + 实战终端 + 自测」；`/docker/learn/` 是文章学习地图（按阶段读文的顺序）；卡牌图鉴在 `/docker/cards/`。正文仍留在 `/posts/<slug>/`，三套 URL 互不冲突。
 - **三份数据源**（改内容只改 YAML）：
   - `data/docker/curriculum.yaml`：章节、关卡、XP、难度、目标、测验、等级、徽章
   - `data/docker/labs.yaml`：每关终端任务 —— `brief`、`init`（预置镜像/卷/网络/compose/权限）、`tasks[].check` 验收、`hints` 三级提示、`referenceSteps` 参考步数
   - `data/docker/cards.yaml`：36 张知识卡（category、rarity、lesson、summary、command）+ 卡包权重/保底/碎片
+  - `data/docker/path.yaml`：学习地图的阶段划分与篇目归属（`type: guide` 主线 / `type: manual` 手册）；文章顶部系列目录的「手册」标记也读这里，**加新文章时要同步这条**
 - **自动建页**：`content/docker/_content.gotmpl` 生成 `/docker/<lesson-id>/` 并计算上下关；**不要手建课程 md**。
 - **玩法规则**：
   - 主路径：在模拟终端完成任务 → 结算；速通路径：自测满分也能结算（但没有星级）
@@ -211,6 +218,7 @@ git add .; git commit -m "msg"; git push
 
 ## 更新记录
 
+- **2026-11-30（排版：阅读引导）**：新增 `/docker/learn/` 学习地图（`data/docker/path.yaml` 定义 5 阶段，13 篇按阶段重排，教程/手册双轨，标注时长与是否有终端关卡）；文章顶部「系列」卡从「上下篇」升级为可展开的完整篇目目录（当前篇左侧色条高亮 + `aria-current`、手册标签、进度条、跳地图入口），AWS 系列自动兼容无手册标记；课程首页 hero 加入学习地图入口。
 - **2026-11-30（内容：项目结构入门）**：新增 `docker-project-structure.md`（系列第 2 篇），从真实项目目录讲「为什么用 Docker + Dockerfile/.dockerignore/compose.yaml/.env 各管什么」，填补"只有概念、没有项目结构"的空档；原 11 篇 `series_weight` 顺延 +1。
 - **2026-11-23（终端闯关 + 卡牌图鉴）**：每关新增网页版 Docker 模拟终端（`docker-sim.ts`，支持镜像/容器/卷/网络/Compose 子集 + 权限演练），任务达成才能结算，按提示/步数评 1–3 星；新增 36 张知识卡牌、卡包掉落、稀有度保底、碎片合成与记忆闪卡图鉴页 `/docker/cards/`；徽章扩到 9 枚；保留自测速通路径。jsdom 集成测试覆盖终端通关、掉卡、开包、合成、闪卡、旧状态迁移。
 - **2026-11-22（Docker 学习路径）**：新增 `/docker/` 游戏化课程（12 关，Curriculum YAML + Content Adapter 自动建页，XP/等级/徽章/连击/自测全部前端 localStorage）；主菜单与首页横幅入口；站内搜索纳入课程页。

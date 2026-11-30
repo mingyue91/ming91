@@ -1185,6 +1185,170 @@ body {
     }
 }
 
+/* ========== 系列目录（可折叠，显示全篇目） ========== */
+.series-box {
+    .series-bar {
+        height: 2px;
+        margin: 10px 0 8px;
+        border-radius: 99px;
+        background: color-mix(in srgb, var(--accent-color) 14%, transparent);
+        overflow: hidden;
+    }
+
+    .series-bar-fill {
+        display: block;
+        height: 100%;
+        border-radius: inherit;
+        background: var(--accent-color);
+        transition: width 0.3s ease;
+    }
+
+    .series-toc {
+        margin-top: 4px;
+
+        > summary {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin: -6px -10px 0;
+            padding: 6px 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            color: var(--card-text-color-main);
+            transition: background 0.2s ease;
+
+            &::-webkit-details-marker {
+                display: none;
+            }
+
+            &:hover {
+                background: color-mix(in srgb, var(--accent-color) 8%, transparent);
+            }
+        }
+
+        .series-toc-icon {
+            display: inline-flex;
+            flex: none;
+            width: 15px;
+            height: 15px;
+            color: var(--accent-color);
+
+            svg {
+                width: 100%;
+                height: 100%;
+            }
+        }
+
+        .series-toc-label {
+            font-weight: 500;
+        }
+
+        .series-toc-count {
+            font-size: 0.78rem;
+            color: var(--card-text-color-tertiary);
+        }
+
+        .series-toc-chevron {
+            flex: none;
+            width: 7px;
+            height: 7px;
+            margin-left: auto;
+            margin-right: 2px;
+            border-right: 1.5px solid var(--card-text-color-secondary);
+            border-bottom: 1.5px solid var(--card-text-color-secondary);
+            transform: rotate(45deg) translate(-2px, -2px);
+            transition: transform 0.2s ease;
+        }
+
+        &[open] > summary .series-toc-chevron {
+            transform: rotate(-135deg) translate(-2px, -2px);
+        }
+    }
+
+    .series-toc-list {
+        list-style: none;
+        margin: 8px 0 0;
+        padding: 0;
+    }
+
+    .series-toc-item {
+        a {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 7px 10px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            line-height: 1.5;
+            color: var(--card-text-color-secondary);
+            text-decoration: none;
+            transition: background 0.18s ease, color 0.18s ease;
+
+            &:hover {
+                background: color-mix(in srgb, var(--accent-color) 8%, transparent);
+                color: var(--accent-color);
+            }
+        }
+
+        .series-toc-idx {
+            flex: none;
+            width: 20px;
+            text-align: right;
+            font-size: 0.78rem;
+            font-variant-numeric: tabular-nums;
+            color: var(--card-text-color-tertiary);
+        }
+
+        .series-toc-name {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .series-toc-tag {
+            flex: none;
+            padding: 0 6px;
+            border: 1px dashed var(--card-separator-color);
+            border-radius: 4px;
+            font-size: 0.68rem;
+            color: var(--card-text-color-tertiary);
+        }
+
+        &.is-current a {
+            background: color-mix(in srgb, var(--accent-color) 10%, transparent);
+            box-shadow: inset 2px 0 0 var(--accent-color);
+            color: var(--accent-color);
+            font-weight: 500;
+
+            .series-toc-idx {
+                color: var(--accent-color);
+            }
+
+            .series-toc-tag {
+                color: var(--accent-color);
+                border-color: color-mix(in srgb, var(--accent-color) 45%, transparent);
+            }
+        }
+    }
+
+    .series-toc-foot {
+        margin: 10px 0 0;
+        padding-top: 8px;
+        border-top: 1px dashed var(--card-separator-color);
+        font-size: 0.8rem;
+
+        a {
+            color: var(--accent-color);
+            text-decoration: none;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
 /* 响应式调整 */
 @media (max-width: 767px) {
     .series-card-header {

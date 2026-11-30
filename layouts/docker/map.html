@@ -1,0 +1,116 @@
+{{ define "body-class" }}docker-course-page docker-map-page{{ end }}
+
+{{ define "main" }}
+{{- $data := hugo.Data.docker.path -}}
+{{- $count := 0 -}}
+{{- $minutes := 0 -}}
+{{- range $data.stages -}}
+    {{- $count = add $count (len .items) -}}
+    {{- $minutes = add $minutes .minutes -}}
+{{- end -}}
+
+{{- /* 哪些文章有配套的模拟终端关卡：用 curriculum 里的 post 字段反查 */ -}}
+{{- $lessonByPost := dict -}}
+{{- range hugo.Data.docker.curriculum.chapters -}}
+    {{- range .lessons -}}
+        {{- $lessonByPost = merge $lessonByPost (dict .post .id) -}}
+    {{- end -}}
+{{- end -}}
+
+{{- $first := "" -}}
+{{- with index $data.stages 0 -}}{{- with index .items 0 -}}{{- $first = .post -}}{{- end -}}{{- end -}}
+
+<div class="docker-map">
+    <nav class="lesson-breadcrumb">
+        <a href="{{ "docker/" | relURL }}">← Docker 学习路径</a>
+        <span class="crumb-sep">/</span>
+        <span>学习地图</span>
+    </nav>
+
+    <header class="map-hero">
+        <p class="course-kicker">📖 {{ $data.kicker }}</p>
+        <h1 class="course-title">{{ .Title }}</h1>
+        <p class="course-sub">{{ .Description }}</p>
+
+        <div class="map-stats">
+            <div class="map-stat">
+                <strong>{{ $count }}</strong>
+                <span>篇文章</span>
+            </div>
+            <div class="map-stat">
+                <strong>{{ len $data.stages }}</strong>
+                <span>个阶段</span>
+            </div>
+            <div class="map-stat">
+                <strong>{{ $minutes }}</strong>
+                <span>分钟读完</span>
+            </div>
+        </div>
+
+        <div class="map-actions">
+            {{- with $first }}
+            <a class="course-start" href="{{ printf "posts/%s/" . | relURL }}">从第 1 篇开始</a>
+            {{- end }}
+            <a class="map-practice" href="{{ "docker/" | relURL }}">先去练终端 →</a>
+        </div>
+    </header>
+
+    <p class="map-intro">{{ $data.intro }}</p>
+
+    <ol class="map-stages">
+        {{- range $si, $st := $data.stages }}
+        <li class="map-stage">
+            <div class="stage-head">
+                <span class="stage-no" aria-hidden="true">{{ add $si 1 }}</span>
+                <div class="stage-copy">
+                    <h2 class="stage-title">{{ $st.title }}</h2>
+                    <p class="stage-goal">{{ $st.goal }}</p>
+                </div>
+                <span class="stage-time">约 {{ $st.minutes }} 分钟</span>
+            </div>
+
+            <ul class="stage-items">
+                {{- range $it := $st.items }}
+                {{- $page := site.GetPage (printf "/posts/%s" $it.post) }}
+                {{- with $page }}
+                {{- $lid := index $lessonByPost $it.post }}
+                <li class="stage-item{{ if eq $it.type "manual" }} is-manual{{ end }}">
+                    <div class="item-row">
+                        <a class="item-main" href="{{ .RelPermalink }}">
+                            <span class="item-body">
+                                <span class="item-head">
+                                    <span class="item-title">{{ .Title }}</span>
+                                    {{- if eq $it.type "manual" }}<span class="item-tag">手册</span>{{ end }}
+                                </span>
+                                {{- with $it.note }}<span class="item-note">{{ . }}</span>{{ end }}
+                            </span>
+                            <span class="item-arrow" aria-hidden="true">→</span>
+                        </a>
+                        {{- with $lid }}
+                        <a class="item-lab" href="{{ printf "docker/%s/" . | relURL }}" title="有配套模拟终端关卡">练终端</a>
+                        {{- else }}
+                        <span class="item-lab item-lab--empty" aria-hidden="true"></span>
+                        {{- end }}
+                    </div>
+                </li>
+                {{- end }}
+                {{- end }}
+            </ul>
+        </li>
+        {{- end }}
+    </ol>
+
+    <p class="map-legend">
+        <span class="legend-chip"><span class="item-tag">手册</span> {{ $data.legend_manual }}</span>
+        <span class="legend-chip"><span class="item-lab">练终端</span> {{ $data.legend_lab }}</span>
+        <span class="legend-chip">没有标记就是{{ $data.legend_guide }}，一路读下去即可</span>
+    </p>
+
+    <aside class="map-outro">
+        <h2>{{ $data.outro_title }}</h2>
+        <p>{{ $data.outro }}</p>
+    </aside>
+</div>
+
+{{ partialCached "footer/footer" . }}
+{{ end }}
