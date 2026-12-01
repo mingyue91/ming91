@@ -139,6 +139,7 @@ draft: false
 | 文章页覆盖（桌面端 TOC 侧栏） | `layouts/_partials/article/article.html` |
 | 文章底部**「打印 / 导出 PDF」**按钮：直接 `window.print()`，由 `@media print` 样式排版（矢量文字、可选中；2026-10-24 起不再依赖 html2pdf） | `layouts/_partials/article/components/footer.html`、`assets/scss/custom.scss` |
 | **代码块复制按钮**（SVG 图标 + Toast 提示） | `static/js/code-copy.js`、`assets/icons/copy.svg`、`assets/scss/custom.scss` |
+| **代码块放大阅读**：每个代码块头部「放大」按钮，点击弹出全屏遮罩层（语言标签 + 复制 + 关闭，Esc/点击遮罩关闭，body 锁滚动，移动端全屏铺满，超长代码弹层内滚动） | `layouts/_markup/render-codeblock.html`、`assets/ts/custom.ts`（`zoomCode`）、`assets/scss/custom.scss`（`.code-zoom-*`） |
 | 全局脚本注入 | `layouts/_partials/head/custom.html` |
 | 图标与默认社交卡片：favicon(16/32/48)、apple-touch-icon(180)、og:image(1200×630) | `layouts/_partials/head/custom.html`、`static/favicon.ico`、`static/apple-touch-icon.png`、`static/og-default.jpg` |
 | RSS 只输出摘要；tag/category 不再各自生成 RSS | `layouts/rss.xml`、`hugo.toml`（`[services.rss] limit = 10`、`[outputs] term = ["HTML"]`） |
@@ -225,6 +226,7 @@ git add .; git commit -m "msg"; git push
 
 ## 更新记录
 
+- **2026-12-01（功能：代码块放大阅读）**：每个代码块头部新增「放大」按钮，点击弹出全屏遮罩层放大阅读——顶部语言标签 + 复制 + 关闭按钮，Esc 或点击遮罩关闭，body 锁定滚动，移动端全屏铺满，超长代码弹层内滚动。关键坑：① Hugo 的 libsass 不支持 `min(960px,100%)` 混合单位（报 `Incompatible units: '%' and 'px'`），改用 `width:100% + max-width:960px`；② flex 容器里 `overflow:auto` 的子项必须加 `min-height:0` 才会收缩触发滚动，否则长代码底部被截断；③ 弹层用 `height:100%; max-height:90vh` 让 `pre` 获得确定高度。CDP 实测：22 个放大按钮齐全、点击弹出、Esc 关闭、滚动正常。
 - **2026-11-30（内容：扩写《云计算入门》）**：`cloud-intro.md` 从 3 句扩到约 180 行，作为 AWS 系列第 1 篇的总纲——补齐「买服务器 vs 租服务」成本对比、NIST 五特征、IaaS/PaaS/SaaS 责任分界线表、CaaS/FaaS 延伸、四种部署模式、Region/AZ/Edge 三个地理概念与跨 AZ 高可用、四种计费方式（按需 / Savings Plans / RI / Spot）与三处账单刺客、六个常见误区、9 篇系列阅读顺序表；新增 `docs:` 4 条官方外链（已逐条抓取核验），修正系列表顺序与第 9 篇遗漏。
 
 - **2026-11-30（排版：首页极简）**：首页中间栏只保留「搜索框 + Docker 学习路径」两块——搜索框置顶，删除 `category-tabs` 分类标签及其筛选逻辑（`home-filter.js` 只剩关键词过滤）；新增 `.home-main` 包裹层，绕过主题 `main.main` 的 `--section-separation` 大间距（原先三块之间各空约 100px），搜索框↔横幅 14px、横幅↔列表 22px；横幅压缩为一行紧凑入口，并修正字号（主题 `html` 为 `62.5%`，即 1rem = 10px，原 0.9rem/0.72rem 实际只有 9px/7.2px）。
