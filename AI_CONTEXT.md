@@ -225,6 +225,8 @@ git add .; git commit -m "msg"; git push
 
 ## 更新记录
 
+- **2026-11-30（内容：扩写《云计算入门》）**：`cloud-intro.md` 从 3 句扩到约 180 行，作为 AWS 系列第 1 篇的总纲——补齐「买服务器 vs 租服务」成本对比、NIST 五特征、IaaS/PaaS/SaaS 责任分界线表、CaaS/FaaS 延伸、四种部署模式、Region/AZ/Edge 三个地理概念与跨 AZ 高可用、四种计费方式（按需 / Savings Plans / RI / Spot）与三处账单刺客、六个常见误区、9 篇系列阅读顺序表；新增 `docs:` 4 条官方外链（已逐条抓取核验），修正系列表顺序与第 9 篇遗漏。
+
 - **2026-11-30（排版：首页极简）**：首页中间栏只保留「搜索框 + Docker 学习路径」两块——搜索框置顶，删除 `category-tabs` 分类标签及其筛选逻辑（`home-filter.js` 只剩关键词过滤）；新增 `.home-main` 包裹层，绕过主题 `main.main` 的 `--section-separation` 大间距（原先三块之间各空约 100px），搜索框↔横幅 14px、横幅↔列表 22px；横幅压缩为一行紧凑入口，并修正字号（主题 `html` 为 `62.5%`，即 1rem = 10px，原 0.9rem/0.72rem 实际只有 9px/7.2px）。
 
 - **2026-11-30（内容：补 4 篇专题）**：新增 `docker-image-layers.md`（镜像分层与构建缓存）、`docker-network-modes.md`（四种网络模式）、`docker-compose-file.md`（compose.yaml 语法）、`docker-troubleshooting.md`（容器排障方法论），补齐审计出的四大缺口；4 篇均带 `docs:` 官方外链（共 16 条，链接逐条核验：bridge/host 驱动页、`build/cache`、`compose-file/services`、`container logs|exec|inspect`）。系列扩到 17 篇，`path.yaml` 由 5 阶段改为 6 阶段（新增「网络与数据」「排障与进阶」），9 篇旧文 `series_weight` 顺延。
