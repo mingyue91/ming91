@@ -248,6 +248,7 @@
     background: var(--pre-background-color);
     border: 1px solid var(--card-separator-color);
     overflow: hidden;
+    transition: width 0.28s cubic-bezier(0.4, 0, 0.2, 1), left 0.28s cubic-bezier(0.4, 0, 0.2, 1), transform 0.28s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.28s ease;
 }
 
 /* 与主题保持一致：正文内代码块通栏显示 */
@@ -1512,151 +1513,77 @@ body {
     }
 }
 
-/* ========== 代码块放大阅读（全屏遮罩层） ========== */
-.code-zoom-overlay {
-    position: fixed;
-    inset: 0;
-    z-index: 9999;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 24px;
-    background: rgba(0, 0, 0, 0.6);
-    -webkit-backdrop-filter: blur(4px);
-    backdrop-filter: blur(4px);
-    opacity: 0;
-    transition: opacity 0.2s ease;
+/* ========== 代码块就地展开（类似终端最大化） ========== */
+/* 展开态：突破文章卡片宽度，向两侧加宽到接近视口并放大字号 */
+.code-block-wrapper.expanded {
+    position: relative;
+    z-index: 20;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 92vw;
+    max-width: 1400px;
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.28);
 
-    &.open {
-        opacity: 1;
+    /* 放大字号 */
+    .code-block-content {
+        padding: 22px 28px;
     }
-}
 
-.code-zoom-dialog {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    max-width: 960px;
-    height: 100%;
-    max-height: 90vh;
-    border-radius: 14px;
-    overflow: hidden;
-    background: var(--pre-background-color);
-    border: 1px solid var(--card-separator-color);
-    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.35);
-    transform: translateY(12px) scale(0.98);
-    transition: transform 0.2s ease;
-
-    .code-zoom-overlay.open & {
-        transform: translateY(0) scale(1);
+    .code-block-content pre code {
+        font-size: 1.35rem !important;
+        line-height: 1.85 !important;
     }
-}
 
-.code-zoom-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    padding: 10px 16px;
-    background: color-mix(in srgb, var(--card-separator-color) 18%, transparent);
-    border-bottom: 1px solid var(--card-separator-color);
-
-    [data-scheme="dark"] & {
-        background: color-mix(in srgb, var(--card-separator-color) 28%, transparent);
+    /* 展开态高亮标题栏，提示当前处于展开状态 */
+    .code-block-header {
+        background: color-mix(in srgb, var(--accent-color) 16%, transparent);
+        border-bottom: 2px solid var(--accent-color);
     }
-}
 
-.code-zoom-lang {
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    font-family: 'SF Mono', 'Fira Code', 'Monaco', monospace;
-    font-size: 0.72rem;
-    font-weight: 600;
-    color: var(--card-text-color-secondary);
-    opacity: 0.85;
-}
-
-.code-zoom-actions {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.code-zoom-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 6px 12px;
-    font-size: 0.75rem;
-    font-family: inherit;
-    font-weight: 500;
-    color: var(--card-text-color-secondary);
-    background: var(--card-background);
-    border: 1px solid var(--card-separator-color);
-    border-radius: 8px;
-    cursor: pointer;
-    transition: all 0.2s ease;
-    white-space: nowrap;
-
-    &:hover {
+    /* 展开态放大按钮高亮 */
+    .code-block-zoom {
         color: var(--accent-color);
         border-color: var(--accent-color);
-        background: color-mix(in srgb, var(--accent-color) 8%, transparent);
-    }
-
-    &.code-zoom-copy.copied {
-        background: linear-gradient(135deg, #10b981, #059669) !important;
-        border-color: #10b981 !important;
-        color: white !important;
-    }
-
-    &.code-zoom-close {
-        padding: 6px 8px;
+        background: color-mix(in srgb, var(--accent-color) 12%, transparent);
     }
 }
 
-.code-zoom-body {
-    margin: 0;
-    padding: 20px 24px;
-    overflow: auto;
-    flex: 1 1 auto;
-    min-height: 0;
-    background: var(--pre-background-color);
-
-    code {
-        font-family: 'SF Mono', 'Fira Code', 'Monaco', 'Consolas', monospace !important;
-        font-size: 0.95rem !important;
-        line-height: 1.75 !important;
-        letter-spacing: 0.02em;
-        color: var(--card-text-color-main);
-        white-space: pre;
-    }
+/* 展开时临时解除文章卡片 overflow，让代码块能超出边界 */
+.main-article.code-expanded-host {
+    overflow: visible;
 }
 
-body.code-zoom-active {
+/* 展开态锁定页面滚动 */
+body.code-expanded-active {
     overflow: hidden;
 }
 
 @media (max-width: 767px) {
-    .code-zoom-overlay {
-        padding: 0;
-    }
+    .code-block-wrapper.expanded {
+        width: 96vw;
+        max-width: none;
 
-    .code-zoom-dialog {
-        width: 100%;
-        height: 100%;
-        max-height: 100%;
-        border-radius: 0;
-        border: none;
-    }
+        .code-block-content {
+            padding: 16px 16px;
+        }
 
-    .code-zoom-body {
-        padding: 16px;
+        .code-block-content pre code {
+            font-size: 1.1rem !important;
+        }
     }
 }
 
 @media print {
-    .code-zoom-overlay {
-        display: none !important;
+    .code-block-wrapper.expanded {
+        position: static;
+        left: auto;
+        transform: none;
+        width: 100%;
+        max-width: none;
+        box-shadow: none;
+
+        .code-block-content pre code {
+            font-size: 0.875rem !important;
+        }
     }
 }

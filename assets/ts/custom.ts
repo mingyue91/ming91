@@ -21,8 +21,6 @@ const ZOOM_ICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" w
 
 const ZOOM_OUT_ICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" y1="10" x2="21" y2="3"/><line x1="3" y1="21" x2="10" y2="14"/></svg>';
 
-const CLOSE_ICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>';
-
 function getCodeElement(wrapper: Element): HTMLElement | null {
     const codes = wrapper.querySelectorAll('code');
     if (!codes.length) return null;
@@ -77,102 +75,35 @@ function zoomCode(btn: HTMLButtonElement) {
     const wrapper = btn.closest('.code-block-wrapper');
     if (!wrapper) return;
 
-    const codeEl = getCodeElement(wrapper);
-    const lang = wrapper.getAttribute('data-lang') || 'text';
-    const source = codeEl ? (codeEl.innerText || codeEl.textContent || '').replace(/\n+$/, '') : '';
+    const expanded = wrapper.classList.toggle('expanded');
 
-    const existing = document.querySelector('.code-zoom-overlay');
-    if (existing) existing.remove();
-
-    const overlay = document.createElement('div');
-    overlay.className = 'code-zoom-overlay';
-    overlay.setAttribute('role', 'dialog');
-    overlay.setAttribute('aria-modal', 'true');
-    overlay.setAttribute('aria-label', '代码放大阅读');
-
-    const dialog = document.createElement('div');
-    dialog.className = 'code-zoom-dialog';
-
-    const header = document.createElement('div');
-    header.className = 'code-zoom-header';
-
-    const langLabel = document.createElement('span');
-    langLabel.className = 'code-zoom-lang';
-    langLabel.textContent = lang;
-
-    const actions = document.createElement('div');
-    actions.className = 'code-zoom-actions';
-
-    const copyBtn = document.createElement('button');
-    copyBtn.type = 'button';
-    copyBtn.className = 'code-zoom-btn code-zoom-copy';
-    copyBtn.setAttribute('aria-label', '复制代码');
-    copyBtn.innerHTML = '<span class="copy-icon">' + COPY_ICON + '</span><span class="copy-text">复制</span>';
-
-    const closeBtn = document.createElement('button');
-    closeBtn.type = 'button';
-    closeBtn.className = 'code-zoom-btn code-zoom-close';
-    closeBtn.setAttribute('aria-label', '关闭');
-    closeBtn.title = '关闭 (Esc)';
-    closeBtn.innerHTML = '<span class="zoom-icon">' + CLOSE_ICON + '</span>';
-
-    actions.appendChild(copyBtn);
-    actions.appendChild(closeBtn);
-    header.appendChild(langLabel);
-    header.appendChild(actions);
-
-    const body = document.createElement('pre');
-    body.className = 'code-zoom-body';
-    const code = document.createElement('code');
-    code.textContent = source;
-    body.appendChild(code);
-
-    dialog.appendChild(header);
-    dialog.appendChild(body);
-    overlay.appendChild(dialog);
-    document.body.appendChild(overlay);
-
-    const close = () => {
-        overlay.classList.remove('open');
-        document.body.classList.remove('code-zoom-active');
-        window.setTimeout(() => overlay.remove(), 200);
-    };
-
-    copyBtn.addEventListener('click', async () => {
-        try {
-            await navigator.clipboard.writeText(source);
-            copyBtn.classList.add('copied');
-            const icon = copyBtn.querySelector('.copy-icon');
-            const label = copyBtn.querySelector('.copy-text');
-            if (icon) icon.innerHTML = CHECK_ICON;
-            if (label) label.textContent = '已复制';
-            window.setTimeout(() => {
-                copyBtn.classList.remove('copied');
-                if (icon) icon.innerHTML = COPY_ICON;
-                if (label) label.textContent = '复制';
-            }, 1800);
-        } catch (err) {
-            console.error('复制失败:', err);
+    // 展开时临时解除文章卡片的 overflow:hidden，让代码块能突破宽度
+    const article = wrapper.closest('.main-article');
+    if (article) {
+        if (expanded) {
+            article.classList.add('code-expanded-host');
+        } else {
+            article.classList.remove('code-expanded-host');
         }
-    });
+    }
 
-    closeBtn.addEventListener('click', close);
+    // 展开时锁定页面滚动，收起恢复
+    document.body.classList.toggle('code-expanded-active', expanded);
 
-    overlay.addEventListener('click', (e) => {
-        if (e.target === overlay) close();
-    });
+    // 更新按钮文案与图标
+    const label = btn.querySelector('.zoom-text');
+    const icon = btn.querySelector('.zoom-icon');
+    if (label) label.textContent = expanded ? '收起' : '放大';
+    if (icon) icon.innerHTML = expanded ? ZOOM_OUT_ICON : ZOOM_ICON;
+    btn.setAttribute('aria-label', expanded ? '收起代码' : '放大阅读');
+    btn.title = expanded ? '收起' : '放大阅读';
 
-    document.addEventListener('keydown', function onKey(e) {
-        if (e.key === 'Escape') {
-            close();
-            document.removeEventListener('keydown', onKey);
-        }
-    });
-
-    requestAnimationFrame(() => {
-        overlay.classList.add('open');
-    });
-    document.body.classList.add('code-zoom-active');
+    // 展开后滚动到代码块顶部，让用户聚焦
+    if (expanded) {
+        window.setTimeout(() => {
+            wrapper.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 120);
+    }
 }
 
 function init() {
