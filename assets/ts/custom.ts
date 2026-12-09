@@ -77,13 +77,29 @@ function zoomCode(btn: HTMLButtonElement) {
 
     const expanded = wrapper.classList.toggle('expanded');
 
-    // 展开时临时解除文章卡片的 overflow:hidden，让代码块能突破宽度
-    const article = wrapper.closest('.main-article');
-    if (article) {
-        if (expanded) {
-            article.classList.add('code-expanded-host');
-        } else {
-            article.classList.remove('code-expanded-host');
+    // 展开时把代码块临时移到 body 下，脱离 .main-article 的 backdrop-filter 包含块，
+    // 让 position:fixed 真正相对视口居中；收起时移回原位。
+    if (expanded) {
+        const host = wrapper.closest('.main-article');
+        if (host) {
+            const article = host as HTMLElement;
+            // 记录插入点，便于收起时还原
+            wrapper.setAttribute('data-zoom-anchor', '');
+            (wrapper as any).__zoomParent = wrapper.parentElement;
+            (wrapper as any).__zoomNext = wrapper.nextElementSibling;
+        }
+        document.body.appendChild(wrapper);
+    } else {
+        const parent = (wrapper as any).__zoomParent as Node | null;
+        const next = (wrapper as any).__zoomNext as Node | null;
+        if (parent) {
+            if (next && next.parentNode === parent) {
+                parent.insertBefore(wrapper, next);
+            } else {
+                parent.appendChild(wrapper);
+            }
+            (wrapper as any).__zoomParent = null;
+            (wrapper as any).__zoomNext = null;
         }
     }
 
@@ -97,13 +113,6 @@ function zoomCode(btn: HTMLButtonElement) {
     if (icon) icon.innerHTML = expanded ? ZOOM_OUT_ICON : ZOOM_ICON;
     btn.setAttribute('aria-label', expanded ? '收起代码' : '放大阅读');
     btn.title = expanded ? '收起' : '放大阅读';
-
-    // 展开后滚动到代码块顶部，让用户聚焦
-    if (expanded) {
-        window.setTimeout(() => {
-            wrapper.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }, 120);
-    }
 }
 
 function init() {

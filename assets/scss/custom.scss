@@ -1516,13 +1516,19 @@ body {
 /* ========== 代码块就地展开（类似终端最大化） ========== */
 /* 展开态：突破文章卡片宽度，向两侧加宽到接近视口并放大字号 */
 .code-block-wrapper.expanded {
-    position: relative;
-    z-index: 20;
-    left: 50%;
-    transform: translateX(-50%);
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    right: 0;
+    top: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    transform: translateY(-50%);
     width: 92vw;
     max-width: 1400px;
-    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.28);
+    max-height: 88vh;
+    overflow: auto;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.32);
 
     /* 放大字号 */
     .code-block-content {
