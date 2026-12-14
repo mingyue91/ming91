@@ -123,8 +123,15 @@ draft: false
 | 云计算 | AWS 入门与常用服务：IAM、S3、RDS / DynamoDB、ALB、存储选型 |
 | 容器技术 | Docker 从入门到实战：Dockerfile、镜像与容器命令、存储与网络、Compose |
 | 编程与工具 | Python 等语言笔记，以及 OpenCode 这类效率工具 |
+| Linux | 从零开始的 Linux 入门：命令行、文件系统、权限、dnf/yum、vi、监控 |
 
 标签约定：**不使用 `入门` / `进阶` / `docker` / `aws` / `工具` 这类噪音标签**（几乎每篇都打 = 没有检索价值）；同义词统一（`mysql` 不写 `MySQL`，`security` 并入 `安全`）；`容器` 只保留在讲容器本身的那两篇。
+
+Linux 内容写作约定：
+- **示例环境**：服务器 ESXi 虚拟化 → 虚拟机 CentOS Stream 9 → SSH 远程连接（Windows 客户端）。
+- **示例 IP**：占位用 `10.255.30.xxx`（不写 `192.168.x.x`）。
+- **编辑器**：统一写 `vi`（CentOS 9 里 `vi` 即指向增强版 vim），不写 `vim` 作为操作命令。
+- **包管理**：dnf 与 yum 双轨说明——新系统（CentOS 8/9、RHEL 8/9）用 dnf，老系统（CentOS 7 及更早）用 yum，两者语法一致；并详配国内镜像源（阿里云 / 清华 / 中科大，备份 → 改 baseurl → 清缓存重建）。
 
 ## 自定义功能（相对原主题的改动）
 
