@@ -1593,3 +1593,11 @@ body.code-expanded-active {
         }
     }
 }
+
+// 命令速查目录：待补充占位
+.todo {
+    color: var(--card-text-color-tertiary, #9aa0a6);
+    font-size: 0.85em;
+    font-style: italic;
+    white-space: nowrap;
+}
