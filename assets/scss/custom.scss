@@ -738,6 +738,22 @@ body {
     box-shadow: var(--glass-shadow);
 }
 
+// 超长目录时，右侧粘性边栏内部滚动，避免顶部条目被裁切
+.right-sidebar.sticky {
+    max-height: 100vh;
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+
+.right-sidebar.sticky::-webkit-scrollbar {
+    width: 4px;
+}
+
+.right-sidebar.sticky::-webkit-scrollbar-thumb {
+    background: var(--card-text-color-tertiary);
+    border-radius: 2px;
+}
+
 .main-article {
     border: 1px solid var(--glass-border);
 }

@@ -25,6 +25,9 @@ draft: false
 
 在接触具体命令前，先认识命令行里的各种符号——它们是组合命令、构建复杂操作的基础。
 
+- **本站详解**：[Shell 符号与特殊用法大全](/posts/linux-shell-special-characters/)
+- **官方文档**：[Bash 手册 · 特殊参数](https://www.gnu.org/software/bash/manual/html_node/Special-Parameters.html)
+
 | 符号 | 名称 | 作用 | 示例 |
 |------|------|------|------|
 | `\|` | 管道 | 把前一个命令的输出，作为后一个命令的输入 | `ls -l \| grep "^d"` |
