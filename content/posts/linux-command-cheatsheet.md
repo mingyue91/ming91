@@ -50,11 +50,41 @@ draft: false
 
 ---
 
-## 一、系统操作命令
+## 一、Linux 系统常用命令
+
+这些是日常使用频率最高的核心命令，新手先掌握这一批，就能应对绝大多数操作。
 
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
-| `shutdown` | {{< todo >}} | [shutdown(8)](https://man7.org/linux/man-pages/man8/shutdown.8.html) | [systemd](https://www.freedesktop.org/software/systemd/man/latest/shutdown.html) |
+| `ls` | [详解]({{< ref "linux-ls-command" >}}) | [ls(1)](https://man7.org/linux/man-pages/man1/ls.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#ls-invocation) |
+| `cd` | [详解]({{< ref "linux-cd-command" >}}) | [cd(1p)](https://man7.org/linux/man-pages/man1/cd.1p.html) | [bash](https://www.gnu.org/software/bash/manual/html_node/Bourne-Shell-Builtins.html) |
+| `pwd` | [详解]({{< ref "linux-pwd-command" >}}) | [pwd(1)](https://man7.org/linux/man-pages/man1/pwd.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#pwd-invocation) |
+| `cat` | {{< todo >}} | [cat(1)](https://man7.org/linux/man-pages/man1/cat.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#cat-invocation) |
+| `cp` | {{< todo >}} | [cp(1)](https://man7.org/linux/man-pages/man1/cp.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#cp-invocation) |
+| `mv` | {{< todo >}} | [mv(1)](https://man7.org/linux/man-pages/man1/mv.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#mv-invocation) |
+| `rm` | {{< todo >}} | [rm(1)](https://man7.org/linux/man-pages/man1/rm.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#rm-invocation) |
+| `mkdir` | {{< todo >}} | [mkdir(1)](https://man7.org/linux/man-pages/man1/mkdir.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#mkdir-invocation) |
+| `touch` | {{< todo >}} | [touch(1)](https://man7.org/linux/man-pages/man1/touch.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#touch-invocation) |
+| `grep` | {{< todo >}} | [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html) | [GNU grep](https://www.gnu.org/software/grep/manual/grep.html) |
+| `head` | {{< todo >}} | [head(1)](https://man7.org/linux/man-pages/man1/head.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#head-invocation) |
+| `tail` | {{< todo >}} | [tail(1)](https://man7.org/linux/man-pages/man1/tail.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#tail-invocation) |
+| `chmod` | {{< todo >}} | [chmod(1)](https://man7.org/linux/man-pages/man1/chmod.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#chmod-invocation) |
+| `ps` | {{< todo >}} | [ps(1)](https://man7.org/linux/man-pages/man1/ps.1.html) | [procps-ng](https://gitlab.com/procps-ng/procps) |
+| `df` | {{< todo >}} | [df(1)](https://man7.org/linux/man-pages/man1/df.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#df-invocation) |
+| `du` | {{< todo >}} | [du(1)](https://man7.org/linux/man-pages/man1/du.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#du-invocation) |
+| `tar` | {{< todo >}} | [tar(1)](https://man7.org/linux/man-pages/man1/tar.1.html) | [GNU tar](https://www.gnu.org/software/tar/manual/tar.html) |
+| `man` | {{< todo >}} | [man(1)](https://man7.org/linux/man-pages/man1/man.1.html) | [man-db](https://man-db.nongnu.org/) |
+| `shutdown` | [详解]({{< ref "linux-shutdown-command" >}}) | [shutdown(8)](https://man7.org/linux/man-pages/man8/shutdown.8.html) | [systemd](https://www.freedesktop.org/software/systemd/man/latest/shutdown.html) |
+
+> 上面部分命令也会在后续对应的大类里再次出现（比如 `ls` 在「文件与目录命令」），这里是为了让新手有一个「先背这批」的集中入口。每条命令的两个官方链接一致，便于交叉对照。
+
+---
+
+## 二、系统操作命令
+
+| 命令 | 本站详解 | man 手册 | 官方文档 |
+|------|---------|---------|---------|
+| `shutdown` | [详解]({{< ref "linux-shutdown-command" >}}) | [shutdown(8)](https://man7.org/linux/man-pages/man8/shutdown.8.html) | [systemd](https://www.freedesktop.org/software/systemd/man/latest/shutdown.html) |
 | `reboot` | {{< todo >}} | [reboot(8)](https://man7.org/linux/man-pages/man8/reboot.8.html) | [systemctl](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html) |
 | `hostname` | {{< todo >}} | [hostname(1)](https://man7.org/linux/man-pages/man1/hostname.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#hostname-invocation) |
 | `uname` | {{< todo >}} | [uname(1)](https://man7.org/linux/man-pages/man1/uname.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#uname-invocation) |
@@ -67,7 +97,7 @@ draft: false
 
 ---
 
-## 二、用户管理命令
+## 三、用户管理命令
 
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
@@ -84,13 +114,13 @@ draft: false
 
 ---
 
-## 三、文件与目录命令
+## 四、文件与目录命令
 
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
-| `ls` | {{< todo >}} | [ls(1)](https://man7.org/linux/man-pages/man1/ls.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#ls-invocation) |
-| `cd` | {{< todo >}} | [cd(1p)](https://man7.org/linux/man-pages/man1/cd.1p.html) | [bash](https://www.gnu.org/software/bash/manual/html_node/Bourne-Shell-Builtins.html) |
-| `pwd` | {{< todo >}} | [pwd(1)](https://man7.org/linux/man-pages/man1/pwd.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#pwd-invocation) |
+| `ls` | [详解]({{< ref "linux-ls-command" >}}) | [ls(1)](https://man7.org/linux/man-pages/man1/ls.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#ls-invocation) |
+| `cd` | [详解]({{< ref "linux-cd-command" >}}) | [cd(1p)](https://man7.org/linux/man-pages/man1/cd.1p.html) | [bash](https://www.gnu.org/software/bash/manual/html_node/Bourne-Shell-Builtins.html) |
+| `pwd` | [详解]({{< ref "linux-pwd-command" >}}) | [pwd(1)](https://man7.org/linux/man-pages/man1/pwd.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#pwd-invocation) |
 | `cp` | {{< todo >}} | [cp(1)](https://man7.org/linux/man-pages/man1/cp.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#cp-invocation) |
 | `mv` | {{< todo >}} | [mv(1)](https://man7.org/linux/man-pages/man1/mv.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#mv-invocation) |
 | `rm` | {{< todo >}} | [rm(1)](https://man7.org/linux/man-pages/man1/rm.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#rm-invocation) |
@@ -101,7 +131,7 @@ draft: false
 
 ---
 
-## 四、文本处理命令
+## 五、文本处理命令
 
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
@@ -119,7 +149,7 @@ draft: false
 
 ---
 
-## 五、软件包管理命令
+## 六、软件包管理命令
 
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
@@ -129,7 +159,7 @@ draft: false
 
 ---
 
-## 六、权限管理命令
+## 七、权限管理命令
 
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
@@ -139,7 +169,7 @@ draft: false
 
 ---
 
-## 七、网络命令
+## 八、网络命令
 
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
@@ -153,7 +183,7 @@ draft: false
 
 ---
 
-## 八、进程与任务命令
+## 九、进程与任务命令
 
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
@@ -163,7 +193,7 @@ draft: false
 
 ---
 
-## 九、编辑与帮助命令
+## 十、编辑与帮助命令
 
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
@@ -173,7 +203,7 @@ draft: false
 
 ---
 
-## 十、压缩与打包命令
+## 十一、压缩与打包命令
 
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
@@ -183,7 +213,7 @@ draft: false
 
 ---
 
-## 十一、服务器管理常用命令
+## 十二、服务器管理常用命令
 
 面向服务器运维场景的高频命令，覆盖服务、日志、定时任务、磁盘与硬件信息等。
 
