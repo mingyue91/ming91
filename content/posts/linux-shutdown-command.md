@@ -132,5 +132,3 @@ systemctl reboot
 - 广播：`shutdown -h +5 "消息"`，多人服务器先提醒再关机
 - SSH 远程操作时，关机/重启会立刻断开你的连接，属正常现象
 - 现代 Linux 里 `shutdown` 底层走 systemd，和 `poweroff`/`reboot`/`systemctl` 等价；需要「定时 + 广播」时只有 `shutdown` 能做
-
-> 下一篇预告：`reboot` 命令详解。
