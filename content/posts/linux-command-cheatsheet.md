@@ -59,10 +59,10 @@ draft: false
 | `ls` | [详解]({{< ref "linux-ls-command" >}}) | [ls(1)](https://man7.org/linux/man-pages/man1/ls.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#ls-invocation) |
 | `cd` | [详解]({{< ref "linux-cd-command" >}}) | [cd(1p)](https://man7.org/linux/man-pages/man1/cd.1p.html) | [bash](https://www.gnu.org/software/bash/manual/html_node/Bourne-Shell-Builtins.html) |
 | `pwd` | [详解]({{< ref "linux-pwd-command" >}}) | [pwd(1)](https://man7.org/linux/man-pages/man1/pwd.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#pwd-invocation) |
-| `cat` | {{< todo >}} | [cat(1)](https://man7.org/linux/man-pages/man1/cat.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#cat-invocation) |
-| `cp` | {{< todo >}} | [cp(1)](https://man7.org/linux/man-pages/man1/cp.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#cp-invocation) |
-| `mv` | {{< todo >}} | [mv(1)](https://man7.org/linux/man-pages/man1/mv.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#mv-invocation) |
-| `rm` | {{< todo >}} | [rm(1)](https://man7.org/linux/man-pages/man1/rm.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#rm-invocation) |
+| `cat` | [详解]({{< ref "linux-cat-command" >}}) | [cat(1)](https://man7.org/linux/man-pages/man1/cat.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#cat-invocation) |
+| `cp` | [详解]({{< ref "linux-cp-command" >}}) | [cp(1)](https://man7.org/linux/man-pages/man1/cp.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#cp-invocation) |
+| `mv` | [详解]({{< ref "linux-mv-command" >}}) | [mv(1)](https://man7.org/linux/man-pages/man1/mv.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#mv-invocation) |
+| `rm` | [详解]({{< ref "linux-rm-command" >}}) | [rm(1)](https://man7.org/linux/man-pages/man1/rm.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#rm-invocation) |
 | `mkdir` | {{< todo >}} | [mkdir(1)](https://man7.org/linux/man-pages/man1/mkdir.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#mkdir-invocation) |
 | `touch` | {{< todo >}} | [touch(1)](https://man7.org/linux/man-pages/man1/touch.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#touch-invocation) |
 | `grep` | {{< todo >}} | [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html) | [GNU grep](https://www.gnu.org/software/grep/manual/grep.html) |
@@ -121,9 +121,9 @@ draft: false
 | `ls` | [详解]({{< ref "linux-ls-command" >}}) | [ls(1)](https://man7.org/linux/man-pages/man1/ls.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#ls-invocation) |
 | `cd` | [详解]({{< ref "linux-cd-command" >}}) | [cd(1p)](https://man7.org/linux/man-pages/man1/cd.1p.html) | [bash](https://www.gnu.org/software/bash/manual/html_node/Bourne-Shell-Builtins.html) |
 | `pwd` | [详解]({{< ref "linux-pwd-command" >}}) | [pwd(1)](https://man7.org/linux/man-pages/man1/pwd.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#pwd-invocation) |
-| `cp` | {{< todo >}} | [cp(1)](https://man7.org/linux/man-pages/man1/cp.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#cp-invocation) |
-| `mv` | {{< todo >}} | [mv(1)](https://man7.org/linux/man-pages/man1/mv.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#mv-invocation) |
-| `rm` | {{< todo >}} | [rm(1)](https://man7.org/linux/man-pages/man1/rm.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#rm-invocation) |
+| `cp` | [详解]({{< ref "linux-cp-command" >}}) | [cp(1)](https://man7.org/linux/man-pages/man1/cp.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#cp-invocation) |
+| `mv` | [详解]({{< ref "linux-mv-command" >}}) | [mv(1)](https://man7.org/linux/man-pages/man1/mv.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#mv-invocation) |
+| `rm` | [详解]({{< ref "linux-rm-command" >}}) | [rm(1)](https://man7.org/linux/man-pages/man1/rm.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#rm-invocation) |
 | `mkdir` | {{< todo >}} | [mkdir(1)](https://man7.org/linux/man-pages/man1/mkdir.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#mkdir-invocation) |
 | `touch` | {{< todo >}} | [touch(1)](https://man7.org/linux/man-pages/man1/touch.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#touch-invocation) |
 | `find` | {{< todo >}} | [find(1)](https://man7.org/linux/man-pages/man1/find.1.html) | [GNU findutils](https://www.gnu.org/software/findutils/manual/find.html) |
@@ -135,7 +135,7 @@ draft: false
 
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
-| `cat` | {{< todo >}} | [cat(1)](https://man7.org/linux/man-pages/man1/cat.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#cat-invocation) |
+| `cat` | [详解]({{< ref "linux-cat-command" >}}) | [cat(1)](https://man7.org/linux/man-pages/man1/cat.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#cat-invocation) |
 | `less` | {{< todo >}} | [less(1)](https://man7.org/linux/man-pages/man1/less.1.html) | [less 官网](https://www.greenwoodsoftware.com/less/) |
 | `more` | {{< todo >}} | [more(1)](https://man7.org/linux/man-pages/man1/more.1.html) | [util-linux](https://www.kernel.org/pub/linux/utils/util-linux/) |
 | `head` | {{< todo >}} | [head(1)](https://man7.org/linux/man-pages/man1/head.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#head-invocation) |

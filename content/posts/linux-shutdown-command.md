@@ -36,21 +36,24 @@ shutdown -c          # 取消（还没执行的）关机/重启计划
 
 `now` 可以换成具体时间，比如 `shutdown -h 23:00`（今晚 11 点关机）。
 
-## 二、参数速查
+## 二、全部参数
 
 | 参数 | 含义 | 示例 |
 |------|------|------|
-| `-h` | 关机（halt） | `shutdown -h now` |
-| `-r` | 重启（reboot） | `shutdown -r now` |
+| `-h` | 关机（halt，等同 `--poweroff`） | `shutdown -h now` |
+| `-r` / `--reboot` | 重启 | `shutdown -r now` |
 | `-c` | 取消计划 | `shutdown -c` |
-| `-P` | 关机并断电（默认 `-h` 已含） | `shutdown -P now` |
-| `-k` | 只「吓唬」不真关机（发消息但不执行） | `shutdown -k now` |
+| `-P` / `--poweroff` | 关机并断电（`-h` 默认已含） | `shutdown -P now` |
+| `-H` / `--halt` | 停机但不一定断电 | `shutdown -H now` |
+| `-k` | 只发消息不真执行（测试用） | `shutdown -k now` |
+| `-a` | 用 `/etc/shutdown.allow` 控制谁能关机 | `shutdown -a` |
+| `--no-wall` | 不向用户广播消息 | `shutdown --no-wall -h now` |
 | `时间` | 定时执行 | `shutdown -h 23:00` |
 | `+分钟` | N 分钟后执行 | `shutdown -h +10` |
 | `now` | 立即执行 | `shutdown -r now` |
 | `消息` | 广播给在线用户的提示 | `shutdown -h +5 "5 分钟后关机"` |
 
-> 说明：`-P`（断电）在大多数系统上已经是 `-h` 的默认行为，日常用 `-h` 就够；`-k` 常用于测试，只给在线用户发一条「即将关机」的消息，实际上什么也不做。
+> 说明：`-P`（断电）在大多数系统上已经是 `-h` 的默认行为，日常用 `-h` 就够；`-k` 常用于测试，只给在线用户发一条「即将关机」的消息，实际上什么也不做。`-a` 依赖 `/etc/shutdown.allow` 文件（列出允许执行关机命令的用户），日常很少用到。
 
 ## 三、定时关机 / 重启
 
