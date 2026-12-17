@@ -153,8 +153,8 @@ draft: false
 
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
-| `dnf` | {{< todo >}} | [dnf(8)](https://man7.org/linux/man-pages/man8/dnf.8.html) | [dnf 文档](https://dnf.readthedocs.io/) |
-| `yum` | {{< todo >}} | [yum(8)](https://man7.org/linux/man-pages/man8/yum.8.html) | [dnf 文档](https://dnf.readthedocs.io/) |
+| `dnf` | [详解]({{< ref "linux-dnf-command" >}}) | [dnf(8)](https://man7.org/linux/man-pages/man8/dnf.8.html) | [dnf 文档](https://dnf.readthedocs.io/) |
+| `yum` | [详解]({{< ref "linux-yum-command" >}}) | [yum(8)](https://man7.org/linux/man-pages/man8/yum.8.html) | [dnf 文档](https://dnf.readthedocs.io/) |
 | `rpm` | {{< todo >}} | [rpm(8)](https://man7.org/linux/man-pages/man8/rpm.8.html) | [rpm.org](https://rpm.org/) |
 
 ---
