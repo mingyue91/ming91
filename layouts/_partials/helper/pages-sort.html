@@ -1,0 +1,23 @@
+{{- $pages := .Pages -}}
+{{- $ctx := .Context -}}
+
+{{- /* 1. 置顶排序：pinned 的文章排最前（保持原相对顺序） */ -}}
+{{- if or (eq $ctx.Kind "taxonomy") (eq $ctx.Kind "term") (eq $ctx.Kind "section") -}}
+    {{- $pinned := slice -}}
+    {{- $normal := slice -}}
+    {{- range $pages -}}
+        {{- if .Params.pinned -}}
+            {{- $pinned = $pinned | append . -}}
+        {{- else -}}
+            {{- $normal = $normal | append . -}}
+        {{- end -}}
+    {{- end -}}
+    {{- $pages = $pinned | append $normal -}}
+{{- end -}}
+
+{{- /* 2. 按配置排序 */ -}}
+{{- if eq $ctx.Site.Params.SortBy "lastmod" -}}
+    {{- $pages = $pages.ByLastmod.Reverse -}}
+{{- end -}}
+
+{{- return $pages -}}
