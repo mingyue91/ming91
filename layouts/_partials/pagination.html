@@ -19,16 +19,20 @@
     {{- end -}}
 
     <nav class="pagination pagination-dots" role="navigation" aria-label="分页导航">
-        {{- range $pag.Pagers -}}
-            {{- if eq .PageNumber 1 }}
-        <a class="pagination-dot{{ if eq .PageNumber $curr }} is-active{{ end }}" href="{{ .URL }}" aria-label="第 1 页"{{ if eq .PageNumber $curr }} aria-current="page"{{ end }}></a>
-            {{- end -}}
-        {{- end -}}
+        {{- /* 上一页 */ -}}
+        <a class="pagination-arrow{{ if not $pag.Prev }} is-disabled{{ end }}"
+            {{- if $pag.Prev }} href="{{ $pag.Prev.URL }}" aria-label="上一页"{{ else }} aria-disabled="true"{{ end }}>
+            {{ partial "helper/icon" "chevron-left" }}
+        </a>
+
+        {{- /* 第一页 */ -}}
+        <a class="pagination-dot{{ if eq $curr 1 }} is-active{{ end }}" href="{{ $pag.First.URL }}" aria-label="第 1 页"{{ if eq $curr 1 }} aria-current="page"{{ end }}></a>
 
         {{- if gt $start $middleMinPage }}
         <span class="pagination-gap" aria-hidden="true"></span>
         {{- end -}}
 
+        {{- /* 中间页码 */ -}}
         {{- range $pag.Pagers -}}
             {{- if and (gt .PageNumber 1) (lt .PageNumber $total) (ge .PageNumber $start) (le .PageNumber $end) }}
         <a class="pagination-dot{{ if eq .PageNumber $curr }} is-active{{ end }}" href="{{ .URL }}" aria-label="第 {{ .PageNumber }} 页"{{ if eq .PageNumber $curr }} aria-current="page"{{ end }}></a>
@@ -39,10 +43,15 @@
         <span class="pagination-gap" aria-hidden="true"></span>
         {{- end -}}
 
-        {{- range $pag.Pagers -}}
-            {{- if eq .PageNumber $total }}
-        <a class="pagination-dot{{ if eq .PageNumber $curr }} is-active{{ end }}" href="{{ .URL }}" aria-label="第 {{ $total }} 页"{{ if eq .PageNumber $curr }} aria-current="page"{{ end }}></a>
-            {{- end -}}
+        {{- /* 最后一页（总页数 > 1 时才显示，避免与第一页重复） */ -}}
+        {{- if gt $total 1 }}
+        <a class="pagination-dot{{ if eq $curr $total }} is-active{{ end }}" href="{{ $pag.Last.URL }}" aria-label="第 {{ $total }} 页"{{ if eq $curr $total }} aria-current="page"{{ end }}></a>
         {{- end -}}
+
+        {{- /* 下一页 */ -}}
+        <a class="pagination-arrow{{ if not $pag.Next }} is-disabled{{ end }}"
+            {{- if $pag.Next }} href="{{ $pag.Next.URL }}" aria-label="下一页"{{ else }} aria-disabled="true"{{ end }}>
+            {{ partial "helper/icon" "chevron-right" }}
+        </a>
     </nav>
 {{- end -}}
