@@ -68,7 +68,7 @@ draft: false
 | `grep` | [详解]({{< ref "linux-grep-command" >}}) | [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html) | [GNU grep](https://www.gnu.org/software/grep/manual/grep.html) |
 | `head` | [详解]({{< ref "linux-head-command" >}}) | [head(1)](https://man7.org/linux/man-pages/man1/head.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#head-invocation) |
 | `tail` | [详解]({{< ref "linux-tail-command" >}}) | [tail(1)](https://man7.org/linux/man-pages/man1/tail.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#tail-invocation) |
-| `chmod` | {{< todo >}} | [chmod(1)](https://man7.org/linux/man-pages/man1/chmod.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#chmod-invocation) |
+| `chmod` | [详解]({{< ref "linux-chmod-command" >}}) | [chmod(1)](https://man7.org/linux/man-pages/man1/chmod.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#chmod-invocation) |
 | `ps` | {{< todo >}} | [ps(1)](https://man7.org/linux/man-pages/man1/ps.1.html) | [procps-ng](https://gitlab.com/procps-ng/procps) |
 | `df` | {{< todo >}} | [df(1)](https://man7.org/linux/man-pages/man1/df.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#df-invocation) |
 | `du` | {{< todo >}} | [du(1)](https://man7.org/linux/man-pages/man1/du.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#du-invocation) |
@@ -163,7 +163,7 @@ draft: false
 
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
-| `chmod` | {{< todo >}} | [chmod(1)](https://man7.org/linux/man-pages/man1/chmod.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#chmod-invocation) |
+| `chmod` | [详解]({{< ref "linux-chmod-command" >}}) | [chmod(1)](https://man7.org/linux/man-pages/man1/chmod.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#chmod-invocation) |
 | `chown` | {{< todo >}} | [chown(1)](https://man7.org/linux/man-pages/man1/chown.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#chown-invocation) |
 | `chgrp` | {{< todo >}} | [chgrp(1)](https://man7.org/linux/man-pages/man1/chgrp.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#chgrp-invocation) |
 
