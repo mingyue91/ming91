@@ -71,9 +71,9 @@ draft: false
 | `chmod` | [详解]({{< ref "linux-chmod-command" >}}) | [chmod(1)](https://man7.org/linux/man-pages/man1/chmod.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#chmod-invocation) |
 | `ps` | [详解]({{< ref "linux-ps-command" >}}) | [ps(1)](https://man7.org/linux/man-pages/man1/ps.1.html) | [procps-ng](https://gitlab.com/procps-ng/procps) |
 | `df` | [详解]({{< ref "linux-df-command" >}}) | [df(1)](https://man7.org/linux/man-pages/man1/df.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#df-invocation) |
-| `du` | {{< todo >}} | [du(1)](https://man7.org/linux/man-pages/man1/du.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#du-invocation) |
-| `tar` | {{< todo >}} | [tar(1)](https://man7.org/linux/man-pages/man1/tar.1.html) | [GNU tar](https://www.gnu.org/software/tar/manual/tar.html) |
-| `man` | {{< todo >}} | [man(1)](https://man7.org/linux/man-pages/man1/man.1.html) | [man-db](https://man-db.nongnu.org/) |
+| `du` | [详解]({{< ref "linux-du-command" >}}) | [du(1)](https://man7.org/linux/man-pages/man1/du.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#du-invocation) |
+| `tar` | [详解]({{< ref "linux-tar-command" >}}) | [tar(1)](https://man7.org/linux/man-pages/man1/tar.1.html) | [GNU tar](https://www.gnu.org/software/tar/manual/tar.html) |
+| `man` | [详解]({{< ref "linux-man-command" >}}) | [man(1)](https://man7.org/linux/man-pages/man1/man.1.html) | [man-db](https://man-db.nongnu.org/) |
 | `shutdown` | [详解]({{< ref "linux-shutdown-command" >}}) | [shutdown(8)](https://man7.org/linux/man-pages/man8/shutdown.8.html) | [systemd](https://www.freedesktop.org/software/systemd/man/latest/shutdown.html) |
 
 > 上面部分命令也会在后续对应的大类里再次出现（比如 `ls` 在「文件与目录命令」），这里是为了让新手有一个「先背这批」的集中入口。每条命令的两个官方链接一致，便于交叉对照。
@@ -91,7 +91,7 @@ draft: false
 | `date` | {{< todo >}} | [date(1)](https://man7.org/linux/man-pages/man1/date.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#date-invocation) |
 | `uptime` | {{< todo >}} | [uptime(1)](https://man7.org/linux/man-pages/man1/uptime.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#uptime-invocation) |
 | `df` | [详解]({{< ref "linux-df-command" >}}) | [df(1)](https://man7.org/linux/man-pages/man1/df.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#df-invocation) |
-| `du` | {{< todo >}} | [du(1)](https://man7.org/linux/man-pages/man1/du.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#du-invocation) |
+| `du` | [详解]({{< ref "linux-du-command" >}}) | [du(1)](https://man7.org/linux/man-pages/man1/du.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#du-invocation) |
 | `free` | {{< todo >}} | [free(1)](https://man7.org/linux/man-pages/man1/free.1.html) | [procps-ng](https://gitlab.com/procps-ng/procps) |
 | `top` | {{< todo >}} | [top(1)](https://man7.org/linux/man-pages/man1/top.1.html) | [procps-ng](https://gitlab.com/procps-ng/procps) |
 
@@ -199,7 +199,7 @@ draft: false
 |------|---------|---------|---------|
 | `vi` | {{< todo >}} | [vi(1p)](https://man7.org/linux/man-pages/man1/vi.1p.html) | [vim](https://www.vim.org/docs.php) |
 | `nano` | {{< todo >}} | [nano(1)](https://manpages.debian.org/bookworm/nano/nano.1.en.html) | [nano 官网](https://www.nano-editor.org/docs.php) |
-| `man` | {{< todo >}} | [man(1)](https://man7.org/linux/man-pages/man1/man.1.html) | [man-db](https://man-db.nongnu.org/) |
+| `man` | [详解]({{< ref "linux-man-command" >}}) | [man(1)](https://man7.org/linux/man-pages/man1/man.1.html) | [man-db](https://man-db.nongnu.org/) |
 
 ---
 
@@ -207,7 +207,7 @@ draft: false
 
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
-| `tar` | {{< todo >}} | [tar(1)](https://man7.org/linux/man-pages/man1/tar.1.html) | [GNU tar](https://www.gnu.org/software/tar/manual/tar.html) |
+| `tar` | [详解]({{< ref "linux-tar-command" >}}) | [tar(1)](https://man7.org/linux/man-pages/man1/tar.1.html) | [GNU tar](https://www.gnu.org/software/tar/manual/tar.html) |
 | `gzip` | {{< todo >}} | [gzip(1)](https://manpages.debian.org/bookworm/gzip/gzip.1.en.html) | [GNU gzip](https://www.gnu.org/software/gzip/manual/gzip.html) |
 | `unzip` | {{< todo >}} | [unzip(1)](https://manpages.debian.org/bookworm/unzip/unzip.1.en.html) | [Info-ZIP](https://infozip.sourceforge.net/) |
 
