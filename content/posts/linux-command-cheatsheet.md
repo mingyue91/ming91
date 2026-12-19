@@ -63,8 +63,8 @@ draft: false
 | `cp` | [详解]({{< ref "linux-cp-command" >}}) | [cp(1)](https://man7.org/linux/man-pages/man1/cp.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#cp-invocation) |
 | `mv` | [详解]({{< ref "linux-mv-command" >}}) | [mv(1)](https://man7.org/linux/man-pages/man1/mv.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#mv-invocation) |
 | `rm` | [详解]({{< ref "linux-rm-command" >}}) | [rm(1)](https://man7.org/linux/man-pages/man1/rm.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#rm-invocation) |
-| `mkdir` | {{< todo >}} | [mkdir(1)](https://man7.org/linux/man-pages/man1/mkdir.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#mkdir-invocation) |
-| `touch` | {{< todo >}} | [touch(1)](https://man7.org/linux/man-pages/man1/touch.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#touch-invocation) |
+| `mkdir` | [详解]({{< ref "linux-mkdir-command" >}}) | [mkdir(1)](https://man7.org/linux/man-pages/man1/mkdir.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#mkdir-invocation) |
+| `touch` | [详解]({{< ref "linux-touch-command" >}}) | [touch(1)](https://man7.org/linux/man-pages/man1/touch.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#touch-invocation) |
 | `grep` | {{< todo >}} | [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html) | [GNU grep](https://www.gnu.org/software/grep/manual/grep.html) |
 | `head` | {{< todo >}} | [head(1)](https://man7.org/linux/man-pages/man1/head.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#head-invocation) |
 | `tail` | {{< todo >}} | [tail(1)](https://man7.org/linux/man-pages/man1/tail.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#tail-invocation) |
@@ -124,8 +124,8 @@ draft: false
 | `cp` | [详解]({{< ref "linux-cp-command" >}}) | [cp(1)](https://man7.org/linux/man-pages/man1/cp.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#cp-invocation) |
 | `mv` | [详解]({{< ref "linux-mv-command" >}}) | [mv(1)](https://man7.org/linux/man-pages/man1/mv.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#mv-invocation) |
 | `rm` | [详解]({{< ref "linux-rm-command" >}}) | [rm(1)](https://man7.org/linux/man-pages/man1/rm.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#rm-invocation) |
-| `mkdir` | {{< todo >}} | [mkdir(1)](https://man7.org/linux/man-pages/man1/mkdir.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#mkdir-invocation) |
-| `touch` | {{< todo >}} | [touch(1)](https://man7.org/linux/man-pages/man1/touch.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#touch-invocation) |
+| `mkdir` | [详解]({{< ref "linux-mkdir-command" >}}) | [mkdir(1)](https://man7.org/linux/man-pages/man1/mkdir.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#mkdir-invocation) |
+| `touch` | [详解]({{< ref "linux-touch-command" >}}) | [touch(1)](https://man7.org/linux/man-pages/man1/touch.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#touch-invocation) |
 | `find` | {{< todo >}} | [find(1)](https://man7.org/linux/man-pages/man1/find.1.html) | [GNU findutils](https://www.gnu.org/software/findutils/manual/find.html) |
 | `ln` | {{< todo >}} | [ln(1)](https://man7.org/linux/man-pages/man1/ln.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#ln-invocation) |
 
