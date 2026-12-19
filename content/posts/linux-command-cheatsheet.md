@@ -65,9 +65,9 @@ draft: false
 | `rm` | [详解]({{< ref "linux-rm-command" >}}) | [rm(1)](https://man7.org/linux/man-pages/man1/rm.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#rm-invocation) |
 | `mkdir` | [详解]({{< ref "linux-mkdir-command" >}}) | [mkdir(1)](https://man7.org/linux/man-pages/man1/mkdir.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#mkdir-invocation) |
 | `touch` | [详解]({{< ref "linux-touch-command" >}}) | [touch(1)](https://man7.org/linux/man-pages/man1/touch.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#touch-invocation) |
-| `grep` | {{< todo >}} | [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html) | [GNU grep](https://www.gnu.org/software/grep/manual/grep.html) |
-| `head` | {{< todo >}} | [head(1)](https://man7.org/linux/man-pages/man1/head.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#head-invocation) |
-| `tail` | {{< todo >}} | [tail(1)](https://man7.org/linux/man-pages/man1/tail.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#tail-invocation) |
+| `grep` | [详解]({{< ref "linux-grep-command" >}}) | [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html) | [GNU grep](https://www.gnu.org/software/grep/manual/grep.html) |
+| `head` | [详解]({{< ref "linux-head-command" >}}) | [head(1)](https://man7.org/linux/man-pages/man1/head.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#head-invocation) |
+| `tail` | [详解]({{< ref "linux-tail-command" >}}) | [tail(1)](https://man7.org/linux/man-pages/man1/tail.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#tail-invocation) |
 | `chmod` | {{< todo >}} | [chmod(1)](https://man7.org/linux/man-pages/man1/chmod.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#chmod-invocation) |
 | `ps` | {{< todo >}} | [ps(1)](https://man7.org/linux/man-pages/man1/ps.1.html) | [procps-ng](https://gitlab.com/procps-ng/procps) |
 | `df` | {{< todo >}} | [df(1)](https://man7.org/linux/man-pages/man1/df.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#df-invocation) |
@@ -138,9 +138,9 @@ draft: false
 | `cat` | [详解]({{< ref "linux-cat-command" >}}) | [cat(1)](https://man7.org/linux/man-pages/man1/cat.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#cat-invocation) |
 | `less` | {{< todo >}} | [less(1)](https://man7.org/linux/man-pages/man1/less.1.html) | [less 官网](https://www.greenwoodsoftware.com/less/) |
 | `more` | {{< todo >}} | [more(1)](https://man7.org/linux/man-pages/man1/more.1.html) | [util-linux](https://www.kernel.org/pub/linux/utils/util-linux/) |
-| `head` | {{< todo >}} | [head(1)](https://man7.org/linux/man-pages/man1/head.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#head-invocation) |
-| `tail` | {{< todo >}} | [tail(1)](https://man7.org/linux/man-pages/man1/tail.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#tail-invocation) |
-| `grep` | {{< todo >}} | [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html) | [GNU grep](https://www.gnu.org/software/grep/manual/grep.html) |
+| `head` | [详解]({{< ref "linux-head-command" >}}) | [head(1)](https://man7.org/linux/man-pages/man1/head.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#head-invocation) |
+| `tail` | [详解]({{< ref "linux-tail-command" >}}) | [tail(1)](https://man7.org/linux/man-pages/man1/tail.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#tail-invocation) |
+| `grep` | [详解]({{< ref "linux-grep-command" >}}) | [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html) | [GNU grep](https://www.gnu.org/software/grep/manual/grep.html) |
 | `awk` | {{< todo >}} | [awk(1p)](https://man7.org/linux/man-pages/man1/awk.1p.html) | [GNU gawk](https://www.gnu.org/software/gawk/manual/gawk.html) |
 | `sed` | {{< todo >}} | [sed(1)](https://man7.org/linux/man-pages/man1/sed.1.html) | [GNU sed](https://www.gnu.org/software/sed/manual/sed.html) |
 | `sort` | {{< todo >}} | [sort(1)](https://man7.org/linux/man-pages/man1/sort.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#sort-invocation) |
