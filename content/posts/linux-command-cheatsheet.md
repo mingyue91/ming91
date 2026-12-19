@@ -69,8 +69,8 @@ draft: false
 | `head` | [详解]({{< ref "linux-head-command" >}}) | [head(1)](https://man7.org/linux/man-pages/man1/head.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#head-invocation) |
 | `tail` | [详解]({{< ref "linux-tail-command" >}}) | [tail(1)](https://man7.org/linux/man-pages/man1/tail.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#tail-invocation) |
 | `chmod` | [详解]({{< ref "linux-chmod-command" >}}) | [chmod(1)](https://man7.org/linux/man-pages/man1/chmod.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#chmod-invocation) |
-| `ps` | {{< todo >}} | [ps(1)](https://man7.org/linux/man-pages/man1/ps.1.html) | [procps-ng](https://gitlab.com/procps-ng/procps) |
-| `df` | {{< todo >}} | [df(1)](https://man7.org/linux/man-pages/man1/df.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#df-invocation) |
+| `ps` | [详解]({{< ref "linux-ps-command" >}}) | [ps(1)](https://man7.org/linux/man-pages/man1/ps.1.html) | [procps-ng](https://gitlab.com/procps-ng/procps) |
+| `df` | [详解]({{< ref "linux-df-command" >}}) | [df(1)](https://man7.org/linux/man-pages/man1/df.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#df-invocation) |
 | `du` | {{< todo >}} | [du(1)](https://man7.org/linux/man-pages/man1/du.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#du-invocation) |
 | `tar` | {{< todo >}} | [tar(1)](https://man7.org/linux/man-pages/man1/tar.1.html) | [GNU tar](https://www.gnu.org/software/tar/manual/tar.html) |
 | `man` | {{< todo >}} | [man(1)](https://man7.org/linux/man-pages/man1/man.1.html) | [man-db](https://man-db.nongnu.org/) |
@@ -90,7 +90,7 @@ draft: false
 | `uname` | {{< todo >}} | [uname(1)](https://man7.org/linux/man-pages/man1/uname.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#uname-invocation) |
 | `date` | {{< todo >}} | [date(1)](https://man7.org/linux/man-pages/man1/date.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#date-invocation) |
 | `uptime` | {{< todo >}} | [uptime(1)](https://man7.org/linux/man-pages/man1/uptime.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#uptime-invocation) |
-| `df` | {{< todo >}} | [df(1)](https://man7.org/linux/man-pages/man1/df.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#df-invocation) |
+| `df` | [详解]({{< ref "linux-df-command" >}}) | [df(1)](https://man7.org/linux/man-pages/man1/df.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#df-invocation) |
 | `du` | {{< todo >}} | [du(1)](https://man7.org/linux/man-pages/man1/du.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#du-invocation) |
 | `free` | {{< todo >}} | [free(1)](https://man7.org/linux/man-pages/man1/free.1.html) | [procps-ng](https://gitlab.com/procps-ng/procps) |
 | `top` | {{< todo >}} | [top(1)](https://man7.org/linux/man-pages/man1/top.1.html) | [procps-ng](https://gitlab.com/procps-ng/procps) |
@@ -187,7 +187,7 @@ draft: false
 
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
-| `ps` | {{< todo >}} | [ps(1)](https://man7.org/linux/man-pages/man1/ps.1.html) | [procps-ng](https://gitlab.com/procps-ng/procps) |
+| `ps` | [详解]({{< ref "linux-ps-command" >}}) | [ps(1)](https://man7.org/linux/man-pages/man1/ps.1.html) | [procps-ng](https://gitlab.com/procps-ng/procps) |
 | `kill` | {{< todo >}} | [kill(1)](https://man7.org/linux/man-pages/man1/kill.1.html) | [procps-ng](https://gitlab.com/procps-ng/procps) |
 | `jobs` | {{< todo >}} | [jobs(1p)](https://man7.org/linux/man-pages/man1/jobs.1p.html) | [bash](https://www.gnu.org/software/bash/manual/html_node/Job-Control-Builtins.html) |
 
