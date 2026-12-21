@@ -86,9 +86,9 @@ draft: false
 |------|---------|---------|---------|
 | `shutdown` | [详解]({{< ref "linux-shutdown-command" >}}) | [shutdown(8)](https://man7.org/linux/man-pages/man8/shutdown.8.html) | [systemd](https://www.freedesktop.org/software/systemd/man/latest/shutdown.html) |
 | `reboot` | {{< todo >}} | [reboot(8)](https://man7.org/linux/man-pages/man8/reboot.8.html) | [systemctl](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html) |
-| `hostname` | {{< todo >}} | [hostname(1)](https://man7.org/linux/man-pages/man1/hostname.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#hostname-invocation) |
-| `uname` | {{< todo >}} | [uname(1)](https://man7.org/linux/man-pages/man1/uname.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#uname-invocation) |
-| `date` | {{< todo >}} | [date(1)](https://man7.org/linux/man-pages/man1/date.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#date-invocation) |
+| `hostname` | [详解]({{< ref "linux-hostname-command" >}}) | [hostname(1)](https://man7.org/linux/man-pages/man1/hostname.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#hostname-invocation) |
+| `uname` | [详解]({{< ref "linux-uname-command" >}}) | [uname(1)](https://man7.org/linux/man-pages/man1/uname.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#uname-invocation) |
+| `date` | [详解]({{< ref "linux-date-command" >}}) | [date(1)](https://man7.org/linux/man-pages/man1/date.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#date-invocation) |
 | `uptime` | {{< todo >}} | [uptime(1)](https://man7.org/linux/man-pages/man1/uptime.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#uptime-invocation) |
 | `df` | [详解]({{< ref "linux-df-command" >}}) | [df(1)](https://man7.org/linux/man-pages/man1/df.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#df-invocation) |
 | `du` | [详解]({{< ref "linux-du-command" >}}) | [du(1)](https://man7.org/linux/man-pages/man1/du.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#du-invocation) |
