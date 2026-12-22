@@ -21,12 +21,19 @@ draft: false
 
 ---
 
-## 〇、符号与特殊用法
+## 〇、符号与流程控制
 
-在接触具体命令前，先认识命令行里的各种符号——它们是组合命令、构建复杂操作的基础。
+在接触具体命令前，先认识命令行里的各种符号、以及 Shell 脚本的流程控制——它们是组合命令、构建复杂操作、写出真正脚本的基础。
 
-- **本站详解**：[Shell 符号与特殊用法大全](/posts/linux-shell-special-characters/)
+- **本站详解**：[Shell 编程完全指南](/posts/linux-shell-guide/)（含「符号与特殊用法」+「流程控制」两大篇，见下方索引）
 - **官方文档**：[Bash 手册 · 特殊参数](https://www.gnu.org/software/bash/manual/html_node/Special-Parameters.html)
+
+**索引**：
+
+- **上篇 · 符号**：重定向、管道、逻辑运算、通配符、变量、数组、子 shell、heredoc、算术、特殊变量
+- **下篇 · 流程控制**：`if`/`elif`/`else`、`case`、`for`/`while`/`until` 循环、`break`/`continue`、`select` 交互菜单
+
+常用符号速查：
 
 | 符号 | 名称 | 作用 | 示例 |
 |------|------|------|------|

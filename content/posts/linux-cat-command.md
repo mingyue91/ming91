@@ -64,7 +64,7 @@ cat > 新文件.txt <<EOF
 EOF
 ```
 
-上面用 here-doc（`<<EOF`）把多行内容写入文件，是快速创建小文件的常用技巧。here-doc 的详细用法见《[Shell 符号与特殊用法大全]({{< ref "linux-shell-special-characters" >}})》。
+上面用 here-doc（`<<EOF`）把多行内容写入文件，是快速创建小文件的常用技巧。here-doc 的详细用法见《[Shell 编程完全指南]({{< ref "linux-shell-guide" >}})》。
 
 ## 四、拼接文件
 

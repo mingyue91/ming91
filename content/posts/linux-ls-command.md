@@ -145,7 +145,7 @@ ls file?.txt    # ? 匹配单个字符，如 file1.txt、fileA.txt
 ls [abc]*       # 匹配 a、b、c 开头的文件
 ```
 
-通配符的完整用法见《[Shell 符号与特殊用法大全]({{< ref "linux-shell-special-characters" >}})》。
+通配符的完整用法见《[Shell 编程完全指南]({{< ref "linux-shell-guide" >}})》。
 
 ## 六、查看目录本身的信息
 

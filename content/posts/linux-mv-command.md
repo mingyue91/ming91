@@ -68,7 +68,7 @@ mv *.log /backup/logs/    # 把所有 .log 文件移到日志目录
 mv file?.txt /tmp/        # 移动 file1.txt、fileA.txt 等单字符名
 ```
 
-通配符的用法见《[Shell 符号与特殊用法大全]({{< ref "linux-shell-special-characters" >}})》。
+通配符的用法见《[Shell 编程完全指南]({{< ref "linux-shell-guide" >}})》。
 
 ## 五、mv 和 cp 的关键区别
 

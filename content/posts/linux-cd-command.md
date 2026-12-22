@@ -87,7 +87,7 @@ cd -                 # 又回到 /var/log
 cd /tmp              # 改变「当前 shell」的工作目录，持久有效
 ```
 
-像 `ls`、`cat` 这类是外部命令（磁盘上有独立程序），而 `cd`、`pwd`（部分）、`echo`、`export` 等是内建命令。理解这个区别，能帮你明白为什么「脚本里 cd 之后，脚本外面的目录没变」这类问题——因为脚本是在**子 shell**里运行的，子 shell 的 cd 不影响父 shell。详见《[Shell 符号与特殊用法大全]({{< ref "linux-shell-special-characters" >}})》的子 shell 一节。
+像 `ls`、`cat` 这类是外部命令（磁盘上有独立程序），而 `cd`、`pwd`（部分）、`echo`、`export` 等是内建命令。理解这个区别，能帮你明白为什么「脚本里 cd 之后，脚本外面的目录没变」这类问题——因为脚本是在**子 shell**里运行的，子 shell 的 cd 不影响父 shell。详见《[Shell 编程完全指南]({{< ref "linux-shell-guide" >}})》的子 shell 一节。
 
 ## 五、常见误区
 

@@ -101,7 +101,7 @@ mkdir -v a b c
 mkdir -p project/{src,bin,docs,config}
 ```
 
-借助花括号展开（详见《[Shell 符号与特殊用法大全]({{< ref "linux-shell-special-characters" >}})》），一条命令就搭好项目的标准结构：
+借助花括号展开（详见《[Shell 编程完全指南]({{< ref "linux-shell-guide" >}})》），一条命令就搭好项目的标准结构：
 
 ```
 project/
