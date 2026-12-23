@@ -57,6 +57,19 @@ draft: false
 
 ---
 
+## Shell 内置命令
+
+Shell（Bash）自己带了一批「内置命令」，它们不是磁盘上的独立程序，而是由 Shell 直接解释执行，速度更快、且能直接访问 Shell 内部状态（变量、目录等）。这些命令没有单独的 man 手册页（属于 Bash 内建），官方文档统一指向 Bash 手册。
+
+| 命令 | 本站详解 | 官方文档 |
+|------|---------|---------|
+| `echo` | [详解]({{< ref "linux-echo-command" >}}) | [Bash 内建](https://www.gnu.org/software/bash/manual/html_node/Bash-Builtins.html) |
+| `cd` | [详解]({{< ref "linux-cd-command" >}}) | [Bash 内建](https://www.gnu.org/software/bash/manual/html_node/Bourne-Shell-Builtins.html) |
+
+> 说明：`cd`、`echo` 这类内建命令，用 `type 命令` 可查看它是「内建」还是「外部程序」（如 `type echo` 会显示 `echo is a shell builtin`）。
+
+---
+
 ## 一、Linux 系统常用命令
 
 这些是日常使用频率最高的核心命令，新手先掌握这一批，就能应对绝大多数操作。
@@ -92,15 +105,15 @@ draft: false
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
 | `shutdown` | [详解]({{< ref "linux-shutdown-command" >}}) | [shutdown(8)](https://man7.org/linux/man-pages/man8/shutdown.8.html) | [systemd](https://www.freedesktop.org/software/systemd/man/latest/shutdown.html) |
-| `reboot` | {{< todo >}} | [reboot(8)](https://man7.org/linux/man-pages/man8/reboot.8.html) | [systemctl](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html) |
+| `reboot` | [本站详解]({{< ref "linux-reboot-command" >}}) | [reboot(8)](https://man7.org/linux/man-pages/man8/reboot.8.html) | [systemctl](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html) |
 | `hostname` | [详解]({{< ref "linux-hostname-command" >}}) | [hostname(1)](https://man7.org/linux/man-pages/man1/hostname.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#hostname-invocation) |
 | `uname` | [详解]({{< ref "linux-uname-command" >}}) | [uname(1)](https://man7.org/linux/man-pages/man1/uname.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#uname-invocation) |
 | `date` | [详解]({{< ref "linux-date-command" >}}) | [date(1)](https://man7.org/linux/man-pages/man1/date.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#date-invocation) |
-| `uptime` | {{< todo >}} | [uptime(1)](https://man7.org/linux/man-pages/man1/uptime.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#uptime-invocation) |
+| `uptime` | [本站详解]({{< ref "linux-uptime-command" >}}) | [uptime(1)](https://man7.org/linux/man-pages/man1/uptime.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#uptime-invocation) |
 | `df` | [详解]({{< ref "linux-df-command" >}}) | [df(1)](https://man7.org/linux/man-pages/man1/df.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#df-invocation) |
 | `du` | [详解]({{< ref "linux-du-command" >}}) | [du(1)](https://man7.org/linux/man-pages/man1/du.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#du-invocation) |
-| `free` | {{< todo >}} | [free(1)](https://man7.org/linux/man-pages/man1/free.1.html) | [procps-ng](https://gitlab.com/procps-ng/procps) |
-| `top` | {{< todo >}} | [top(1)](https://man7.org/linux/man-pages/man1/top.1.html) | [procps-ng](https://gitlab.com/procps-ng/procps) |
+| `free` | [本站详解]({{< ref "linux-free-command" >}}) | [free(1)](https://man7.org/linux/man-pages/man1/free.1.html) | [procps-ng](https://gitlab.com/procps-ng/procps) |
+| `top` | [本站详解]({{< ref "linux-top-command" >}}) | [top(1)](https://man7.org/linux/man-pages/man1/top.1.html) | [procps-ng](https://gitlab.com/procps-ng/procps) |
 
 ---
 
