@@ -148,7 +148,7 @@ draft: false
 | `head` | [详解]({{< ref "linux-head-command" >}}) | [head(1)](https://man7.org/linux/man-pages/man1/head.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#head-invocation) |
 | `tail` | [详解]({{< ref "linux-tail-command" >}}) | [tail(1)](https://man7.org/linux/man-pages/man1/tail.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#tail-invocation) |
 | `grep` | [详解]({{< ref "linux-grep-command" >}}) | [grep(1)](https://man7.org/linux/man-pages/man1/grep.1.html) | [GNU grep](https://www.gnu.org/software/grep/manual/grep.html) |
-| `awk` | {{< todo >}} | [awk(1p)](https://man7.org/linux/man-pages/man1/awk.1p.html) | [GNU gawk](https://www.gnu.org/software/gawk/manual/gawk.html) |
+| `awk` | [本站详解]({{< ref "linux-awk-command" >}}) | [awk(1p)](https://man7.org/linux/man-pages/man1/awk.1p.html) | [GNU gawk](https://www.gnu.org/software/gawk/manual/gawk.html) |
 | `sed` | {{< todo >}} | [sed(1)](https://man7.org/linux/man-pages/man1/sed.1.html) | [GNU sed](https://www.gnu.org/software/sed/manual/sed.html) |
 | `sort` | {{< todo >}} | [sort(1)](https://man7.org/linux/man-pages/man1/sort.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#sort-invocation) |
 | `uniq` | {{< todo >}} | [uniq(1)](https://man7.org/linux/man-pages/man1/uniq.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#uniq-invocation) |
