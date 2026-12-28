@@ -121,9 +121,9 @@ Shell（Bash）自己带了一批「内置命令」，它们不是磁盘上的�
 
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
-| `useradd` | {{< todo >}} | [useradd(8)](https://man7.org/linux/man-pages/man8/useradd.8.html) | [shadow](https://github.com/shadow-maint/shadow) |
-| `usermod` | {{< todo >}} | [usermod(8)](https://man7.org/linux/man-pages/man8/usermod.8.html) | [shadow](https://github.com/shadow-maint/shadow) |
-| `userdel` | {{< todo >}} | [userdel(8)](https://man7.org/linux/man-pages/man8/userdel.8.html) | [shadow](https://github.com/shadow-maint/shadow) |
+| `useradd` | [本站详解]({{< ref "linux-useradd-command" >}}) | [useradd(8)](https://man7.org/linux/man-pages/man8/useradd.8.html) | [shadow](https://github.com/shadow-maint/shadow) |
+| `usermod` | [本站详解]({{< ref "linux-usermod-command" >}}) | [usermod(8)](https://man7.org/linux/man-pages/man8/usermod.8.html) | [shadow](https://github.com/shadow-maint/shadow) |
+| `userdel` | [本站详解]({{< ref "linux-userdel-command" >}}) | [userdel(8)](https://man7.org/linux/man-pages/man8/userdel.8.html) | [shadow](https://github.com/shadow-maint/shadow) |
 | `passwd` | {{< todo >}} | [passwd(1)](https://man7.org/linux/man-pages/man1/passwd.1.html) | [shadow](https://github.com/shadow-maint/shadow) |
 | `groupadd` | {{< todo >}} | [groupadd(8)](https://man7.org/linux/man-pages/man8/groupadd.8.html) | [shadow](https://github.com/shadow-maint/shadow) |
 | `su` | {{< todo >}} | [su(1)](https://man7.org/linux/man-pages/man1/su.1.html) | [util-linux](https://www.kernel.org/pub/linux/utils/util-linux/) |
@@ -165,7 +165,7 @@ Shell（Bash）自己带了一批「内置命令」，它们不是磁盘上的�
 | `sed` | {{< todo >}} | [sed(1)](https://man7.org/linux/man-pages/man1/sed.1.html) | [GNU sed](https://www.gnu.org/software/sed/manual/sed.html) |
 | `sort` | {{< todo >}} | [sort(1)](https://man7.org/linux/man-pages/man1/sort.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#sort-invocation) |
 | `uniq` | {{< todo >}} | [uniq(1)](https://man7.org/linux/man-pages/man1/uniq.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#uniq-invocation) |
-| `wc` | {{< todo >}} | [wc(1)](https://man7.org/linux/man-pages/man1/wc.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#wc-invocation) |
+| `wc` | [本站详解]({{< ref "linux-wc-command" >}}) | [wc(1)](https://man7.org/linux/man-pages/man1/wc.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#wc-invocation) |
 
 ---
 
@@ -217,7 +217,7 @@ Shell（Bash）自己带了一批「内置命令」，它们不是磁盘上的�
 
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
-| `vi` | {{< todo >}} | [vi(1p)](https://man7.org/linux/man-pages/man1/vi.1p.html) | [vim](https://www.vim.org/docs.php) |
+| `vi` | [本站详解]({{< ref "linux-vi-command" >}}) | [vi(1p)](https://man7.org/linux/man-pages/man1/vi.1p.html) | [vim](https://www.vim.org/docs.php) |
 | `nano` | {{< todo >}} | [nano(1)](https://manpages.debian.org/bookworm/nano/nano.1.en.html) | [nano 官网](https://www.nano-editor.org/docs.php) |
 | `man` | [详解]({{< ref "linux-man-command" >}}) | [man(1)](https://man7.org/linux/man-pages/man1/man.1.html) | [man-db](https://man-db.nongnu.org/) |
 
