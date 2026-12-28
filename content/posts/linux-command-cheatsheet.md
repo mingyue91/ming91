@@ -184,7 +184,7 @@ Shell（Bash）自己带了一批「内置命令」，它们不是磁盘上的�
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
 | `chmod` | [详解]({{< ref "linux-chmod-command" >}}) | [chmod(1)](https://man7.org/linux/man-pages/man1/chmod.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#chmod-invocation) |
-| `chown` | {{< todo >}} | [chown(1)](https://man7.org/linux/man-pages/man1/chown.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#chown-invocation) |
+| `chown` | [本站详解]({{< ref "linux-chown-command" >}}) | [chown(1)](https://man7.org/linux/man-pages/man1/chown.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#chown-invocation) |
 | `chgrp` | {{< todo >}} | [chgrp(1)](https://man7.org/linux/man-pages/man1/chgrp.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#chgrp-invocation) |
 
 ---
