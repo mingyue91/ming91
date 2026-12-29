@@ -146,8 +146,8 @@ Shell（Bash）自己带了一批「内置命令」，它们不是磁盘上的�
 | `rm` | [详解]({{< ref "linux-rm-command" >}}) | [rm(1)](https://man7.org/linux/man-pages/man1/rm.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#rm-invocation) |
 | `mkdir` | [详解]({{< ref "linux-mkdir-command" >}}) | [mkdir(1)](https://man7.org/linux/man-pages/man1/mkdir.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#mkdir-invocation) |
 | `touch` | [详解]({{< ref "linux-touch-command" >}}) | [touch(1)](https://man7.org/linux/man-pages/man1/touch.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#touch-invocation) |
-| `find` | {{< todo >}} | [find(1)](https://man7.org/linux/man-pages/man1/find.1.html) | [GNU findutils](https://www.gnu.org/software/findutils/manual/find.html) |
-| `ln` | {{< todo >}} | [ln(1)](https://man7.org/linux/man-pages/man1/ln.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#ln-invocation) |
+| `find` | [本站详解]({{< ref "linux-find-command" >}}) | [find(1)](https://man7.org/linux/man-pages/man1/find.1.html) | [GNU findutils](https://www.gnu.org/software/findutils/manual/find.html) |
+| `ln` | [本站详解]({{< ref "linux-ln-command" >}}) | [ln(1)](https://man7.org/linux/man-pages/man1/ln.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#ln-invocation) |
 
 ---
 
@@ -175,7 +175,7 @@ Shell（Bash）自己带了一批「内置命令」，它们不是磁盘上的�
 |------|---------|---------|---------|
 | `dnf` | [详解]({{< ref "linux-dnf-command" >}}) | [dnf(8)](https://man7.org/linux/man-pages/man8/dnf.8.html) | [dnf 文档](https://dnf.readthedocs.io/) |
 | `yum` | [详解]({{< ref "linux-yum-command" >}}) | [yum(8)](https://man7.org/linux/man-pages/man8/yum.8.html) | [dnf 文档](https://dnf.readthedocs.io/) |
-| `rpm` | {{< todo >}} | [rpm(8)](https://man7.org/linux/man-pages/man8/rpm.8.html) | [rpm.org](https://rpm.org/) |
+| `rpm` | [本站详解]({{< ref "linux-rpm-command" >}}) | [rpm(8)](https://man7.org/linux/man-pages/man8/rpm.8.html) | [rpm.org](https://rpm.org/) |
 
 ---
 
@@ -193,13 +193,13 @@ Shell（Bash）自己带了一批「内置命令」，它们不是磁盘上的�
 
 | 命令 | 本站详解 | man 手册 | 官方文档 |
 |------|---------|---------|---------|
-| `ping` | {{< todo >}} | [ping(8)](https://man7.org/linux/man-pages/man8/ping.8.html) | [iputils](https://github.com/iputils/iputils) |
-| `curl` | {{< todo >}} | [curl(1)](https://man7.org/linux/man-pages/man1/curl.1.html) | [curl.se](https://curl.se/docs/manpage.html) |
-| `wget` | {{< todo >}} | [wget(1)](https://man7.org/linux/man-pages/man1/wget.1.html) | [GNU wget](https://www.gnu.org/software/wget/manual/wget.html) |
-| `ss` | {{< todo >}} | [ss(8)](https://man7.org/linux/man-pages/man8/ss.8.html) | [iproute2](https://wiki.linuxfoundation.org/networking/iproute2) |
-| `ip` | {{< todo >}} | [ip(8)](https://man7.org/linux/man-pages/man8/ip.8.html) | [iproute2](https://wiki.linuxfoundation.org/networking/iproute2) |
-| `ssh` | {{< todo >}} | [ssh(1)](https://man7.org/linux/man-pages/man1/ssh.1.html) | [OpenSSH](https://man.openbsd.org/ssh.1) |
-| `scp` | {{< todo >}} | [scp(1)](https://man7.org/linux/man-pages/man1/scp.1.html) | [OpenSSH](https://man.openbsd.org/scp.1) |
+| `ping` | [本站详解]({{< ref "linux-ping-command" >}}) | [ping(8)](https://man7.org/linux/man-pages/man8/ping.8.html) | [iputils](https://github.com/iputils/iputils) |
+| `curl` | [本站详解]({{< ref "linux-curl-command" >}}) | [curl(1)](https://man7.org/linux/man-pages/man1/curl.1.html) | [curl.se](https://curl.se/docs/manpage.html) |
+| `wget` | [本站详解]({{< ref "linux-wget-command" >}}) | [wget(1)](https://man7.org/linux/man-pages/man1/wget.1.html) | [GNU wget](https://www.gnu.org/software/wget/manual/wget.html) |
+| `ss` | [本站详解]({{< ref "linux-ss-command" >}}) | [ss(8)](https://man7.org/linux/man-pages/man8/ss.8.html) | [iproute2](https://wiki.linuxfoundation.org/networking/iproute2) |
+| `ip` | [本站详解]({{< ref "linux-ip-command" >}}) | [ip(8)](https://man7.org/linux/man-pages/man8/ip.8.html) | [iproute2](https://wiki.linuxfoundation.org/networking/iproute2) |
+| `ssh` | [本站详解]({{< ref "linux-ssh-command" >}}) | [ssh(1)](https://man7.org/linux/man-pages/man1/ssh.1.html) | [OpenSSH](https://man.openbsd.org/ssh.1) |
+| `scp` | [本站详解]({{< ref "linux-scp-command" >}}) | [scp(1)](https://man7.org/linux/man-pages/man1/scp.1.html) | [OpenSSH](https://man.openbsd.org/scp.1) |
 
 ---
 
