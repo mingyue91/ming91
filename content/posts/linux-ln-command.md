@@ -10,6 +10,9 @@ docs:
   - title: "ln(1) 手册页"
     url: "https://man7.org/linux/man-pages/man1/ln.1.html"
     desc: "ln 命令的官方 man 手册页"
+series: ["Linux文件与目录操作"]
+series_weight: 11
+
 ---
 
 `ln`（link）用于**创建文件链接**。链接分两种——**硬链接**和**符号链接（软链接）**，它们的原理和用途差别很大，新手特别容易混。这篇把两者讲透。

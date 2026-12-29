@@ -13,6 +13,9 @@ docs:
   - title: "GNU gawk 官方手册"
     url: "https://www.gnu.org/software/gawk/manual/gawk.html"
     desc: "GNU awk（gawk）的完整官方文档，变量、函数、内置特性的权威说明"
+series: ["Linux文本处理"]
+series_weight: 5
+
 ---
 
 `awk` 是一个**按「记录」和「字段」处理文本**的程序语言兼命令行工具。如果说 `grep` 负责「找到行」，那 `awk` 负责「把行拆开、挑出想要的字段、再算一算」——做日志分析、数据提取、报表汇总时，它是三件套（`grep`/`sed`/`awk`）里最能干活的。

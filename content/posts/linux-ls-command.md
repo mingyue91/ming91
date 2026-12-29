@@ -13,6 +13,9 @@ docs:
   - title: "GNU coreutils · ls"
     url: "https://www.gnu.org/software/coreutils/manual/coreutils.html#ls-invocation"
     desc: "GNU coreutils 官方手册中 ls 的章节说明"
+series: ["Linux文件与目录操作"]
+series_weight: 1
+
 ---
 
 `ls`（list）是 Linux 里用得最多的命令之一——列出目录里的文件和子目录。几乎每次登录服务器、切换目录后，第一件事就是敲 `ls` 看看「这里有什么」。

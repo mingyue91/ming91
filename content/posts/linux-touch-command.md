@@ -13,6 +13,9 @@ docs:
   - title: "GNU coreutils · touch"
     url: "https://www.gnu.org/software/coreutils/manual/coreutils.html#touch-invocation"
     desc: "GNU coreutils 官方手册中 touch 的章节说明"
+series: ["Linux文件与目录操作"]
+series_weight: 5
+
 ---
 
 `touch` 的本职是**更新文件的时间戳**；当文件不存在时，它顺便创建一个空文件。所以它既是「改时间」的工具，也是最常用的「建空文件」命令。

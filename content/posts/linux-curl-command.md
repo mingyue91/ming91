@@ -13,6 +13,9 @@ docs:
   - title: "curl 官方文档"
     url: "https://curl.se/docs/manpage.html"
     desc: "curl 官方完整参数说明"
+series: ["Linux网络与远程"]
+series_weight: 4
+
 ---
 
 `curl` 是**用命令行发送 HTTP 请求**的瑞士军刀——下载文件、调 API、发 POST、带 Header、测试接口，几乎无所不能。它是后端开发、运维、调试接口最常用的命令之一。

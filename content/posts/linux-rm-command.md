@@ -13,6 +13,9 @@ docs:
   - title: "GNU coreutils · rm"
     url: "https://www.gnu.org/software/coreutils/manual/coreutils.html#rm-invocation"
     desc: "GNU coreutils 官方手册中 rm 的章节说明"
+series: ["Linux文件与目录操作"]
+series_weight: 9
+
 ---
 
 `rm`（remove）用来删除文件或目录。它是**最需要谨慎**的命令——Linux 里 `rm` 删除的文件**没有回收站**，删了就真没了。

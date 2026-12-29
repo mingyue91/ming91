@@ -10,6 +10,9 @@ docs:
   - title: "ip(8) 手册页"
     url: "https://man7.org/linux/man-pages/man8/ip.8.html"
     desc: "ip 命令的官方 man 手册页"
+series: ["Linux网络与远程"]
+series_weight: 2
+
 ---
 
 `ip` 是**配置和查看网络**的现代标准命令——看网卡地址、配 IP、管理路由、查看邻居等。它是老命令 `ifconfig` 的替代品，功能更强、更统一。

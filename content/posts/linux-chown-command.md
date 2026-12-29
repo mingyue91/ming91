@@ -13,6 +13,9 @@ docs:
   - title: "GNU coreutils 手册 · chown"
     url: "https://www.gnu.org/software/coreutils/manual/coreutils.html#chown-invocation"
     desc: "GNU chown 的完整官方文档"
+series: ["Linux用户与权限"]
+series_weight: 12
+
 ---
 
 `chown`（change owner）用来**修改文件或目录的所有者（属主）和所属组（属组）**。文件「归谁所有」决定了谁能对它做什么，是 Linux 权限体系里和 `chmod`（改权限）配套的另一半。

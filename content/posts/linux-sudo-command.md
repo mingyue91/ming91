@@ -13,6 +13,9 @@ docs:
   - title: "sudoers(5) 手册页"
     url: "https://www.sudo.ws/docs/man/sudoers.man/"
     desc: "sudoers 配置文件的权威语法说明，配合 visudo 管理授权"
+series: ["Linux用户与权限"]
+series_weight: 7
+
 ---
 
 `sudo`（superuser do）是 Linux 里「临时提权」的标准工具——**让普通用户以 root（或其他用户）的身份执行某一条命令，用完立即退回原身份**。

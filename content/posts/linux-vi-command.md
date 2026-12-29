@@ -13,6 +13,9 @@ docs:
   - title: "Vim 官方文档"
     url: "https://www.vim.org/docs.php"
     desc: "Vim 的官方文档，完整用户手册与帮助系统"
+series: ["Linux文本处理"]
+series_weight: 7
+
 ---
 
 `vi` 是 Linux 上**最基础、必学的文本编辑器**。几乎所有发行版都自带，服务器上没有图形界面、只能靠命令行时，`vi` 是改配置、写脚本的标配工具。`vim`（Vi Improved）是它的增强版，功能更强，但**核心操作完全兼容**——学会 vi，vim 自然也会了。

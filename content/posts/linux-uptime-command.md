@@ -13,6 +13,9 @@ docs:
   - title: "procps-ng 项目"
     url: "https://gitlab.com/procps-ng/procps"
     desc: "uptime 所属的 procps-ng 工具集（含 ps、top、free 等）"
+series: ["Linux系统与进程"]
+series_weight: 4
+
 ---
 
 `uptime` 一行命令就能告诉你：**现在几点、系统开机多久、有多少用户在线、系统平均负载（load average）**。它是快速判断「这台机器忙不忙、稳不稳定」的第一站。

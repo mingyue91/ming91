@@ -13,6 +13,9 @@ docs:
   - title: "GNU tar 官方手册"
     url: "https://www.gnu.org/software/tar/manual/tar.html"
     desc: "GNU tar 的完整官方文档，全部选项与归档格式的权威说明"
+series: ["Linux文件与目录操作"]
+series_weight: 12
+
 ---
 
 `tar`（tape archive）把多个文件/目录**打包**成一个归档文件，常配合压缩工具（gzip/bzip2）一起用。它是 Linux 备份、分发文件的标准工具。

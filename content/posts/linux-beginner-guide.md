@@ -16,6 +16,9 @@ docs:
   - title: "man-pages(1) 手册页说明"
     url: "https://man7.org/linux/man-pages/man1/man.1.html"
     desc: "man 命令的官方说明——学习如何自己查命令用法，这是 Linux 自学最核心的能力"
+series: ["Linux零基础入门"]
+series_weight: 1
+
 ---
 
 ## 写在前面：这篇教程是给谁的

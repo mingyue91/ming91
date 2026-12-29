@@ -16,6 +16,9 @@ docs:
   - title: "systemctl(1) 手册页"
     url: "https://man7.org/linux/man-pages/man1/systemctl.1.html"
     desc: "systemctl 的官方手册页——CentOS 9 上关机/重启更推荐用 systemctl"
+series: ["Linux系统与进程"]
+series_weight: 9
+
 ---
 
 `shutdown` 是 Linux 里最经典的「关机 / 重启」命令。它名字直白、参数好记，几乎所有发行版都内置。这篇讲清楚它的常用用法，以及它和 `systemctl`、`poweroff`、`reboot`、`halt` 这几个容易混淆命令的关系。

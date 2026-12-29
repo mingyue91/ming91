@@ -13,6 +13,9 @@ docs:
   - title: "shadow-utils 项目"
     url: "https://github.com/shadow-maint/shadow"
     desc: "useradd 所属的 shadow 工具集（含 usermod、userdel、passwd、groupadd 等）"
+series: ["Linux用户与权限"]
+series_weight: 1
+
 ---
 
 `useradd` 用来**创建新用户账号**。服务器上给新同事开账号、给服务创建专用运行用户（如 `nginx`、`mysql`），都靠它。通常需要 root 权限。

@@ -13,6 +13,9 @@ docs:
   - title: "GNU coreutils · pwd"
     url: "https://www.gnu.org/software/coreutils/manual/coreutils.html#pwd-invocation"
     desc: "GNU coreutils 官方手册中 pwd 的章节说明"
+series: ["Linux文件与目录操作"]
+series_weight: 3
+
 ---
 
 `pwd`（print working directory）打印当前所在目录的完整路径。它本身极简单，但配合 `cd` 使用，是新手「不迷路」的保命命令。

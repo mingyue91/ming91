@@ -10,6 +10,9 @@ docs:
   - title: "scp(1) 手册页"
     url: "https://man7.org/linux/man-pages/man1/scp.1.html"
     desc: "scp 命令的官方 man 手册页"
+series: ["Linux网络与远程"]
+series_weight: 7
+
 ---
 
 `scp`（secure copy）用于**在本地和远程服务器之间传输文件**——基于 SSH 加密通道，安全地复制文件。它是 `cp`（本地复制）的远程版，也是运维传文件最常用的命令之一。

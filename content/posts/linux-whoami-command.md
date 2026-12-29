@@ -10,6 +10,9 @@ docs:
   - title: "whoami(1) 手册页"
     url: "https://man7.org/linux/man-pages/man1/whoami.1.html"
     desc: "whoami 命令的官方 man 手册页"
+series: ["Linux用户与权限"]
+series_weight: 8
+
 ---
 
 `whoami`（who am I，我是谁）用于**显示当前登录用户的用户名**。就一个用途，但它在 `su`/`sudo` 切换身份后特别有用——能立刻确认「我现在到底是谁」。

@@ -13,6 +13,9 @@ docs:
   - title: "procps-ng 项目"
     url: "https://gitlab.com/procps-ng/procps"
     desc: "top 所属的 procps-ng 工具集"
+series: ["Linux系统与进程"]
+series_weight: 6
+
 ---
 
 `top` 是 Linux 的**实时进程监控工具**：动态刷新显示系统负载、CPU/内存占用、以及哪些进程最耗资源。机器卡了、负载高了，`top` 是揪出「元凶进程」的第一工具。

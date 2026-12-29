@@ -16,6 +16,9 @@ docs:
   - title: "sudoers(5) 手册页"
     url: "https://www.sudo.ws/docs/man/sudoers.man/"
     desc: "sudoers 配置文件的权威语法说明，visudo 编辑的就是这个文件"
+series: ["Linux零基础入门"]
+series_weight: 2
+
 ---
 
 前面已经逐个拆解了 `ls`、`cd`、`pwd`、`cat`、`cp`、`mv`、`rm` 这些命令各自的参数和用法。这一篇换个角度——**退后一步，看「这类命令」整体**：

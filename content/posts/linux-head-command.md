@@ -13,6 +13,9 @@ docs:
   - title: "GNU coreutils · head"
     url: "https://www.gnu.org/software/coreutils/manual/coreutils.html#head-invocation"
     desc: "GNU coreutils 官方手册中 head 的章节说明"
+series: ["Linux文本处理"]
+series_weight: 1
+
 ---
 
 `head` 输出文件的**开头部分**（默认前 10 行）。快速看一眼文件长啥样、确认格式时最常用。

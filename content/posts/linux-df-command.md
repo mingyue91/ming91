@@ -13,6 +13,9 @@ docs:
   - title: "GNU coreutils · df"
     url: "https://www.gnu.org/software/coreutils/manual/coreutils.html#df-invocation"
     desc: "GNU coreutils 官方手册中 df 的章节说明"
+series: ["Linux文件与目录操作"]
+series_weight: 14
+
 ---
 
 `df`（disk free）查看**文件系统**（磁盘分区/挂载点）的容量和剩余空间。磁盘满了会导致服务挂掉，`df` 是运维日常体检的必查项。

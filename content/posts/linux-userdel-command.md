@@ -13,6 +13,9 @@ docs:
   - title: "shadow-utils 项目"
     url: "https://github.com/shadow-maint/shadow"
     desc: "userdel 所属的 shadow 工具集"
+series: ["Linux用户与权限"]
+series_weight: 3
+
 ---
 
 `userdel` 用来**删除用户账号**。和 `useradd`（创建）、`usermod`（修改）一起，构成用户管理的完整闭环。删除是危险操作，动手前要想清楚。

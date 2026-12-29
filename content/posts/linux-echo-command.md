@@ -13,6 +13,9 @@ docs:
   - title: "echo(1) 手册页"
     url: "https://man7.org/linux/man-pages/man1/echo.1.html"
     desc: "echo 命令的 man 手册页（外部命令版本，coreutils）"
+series: ["Linux文本处理"]
+series_weight: 6
+
 ---
 
 `echo` 用来**在屏幕上输出一行文本**，是写脚本时最常用、也最先接触的命令——调试时打印变量、提示用户、生成输出，几乎都靠它。

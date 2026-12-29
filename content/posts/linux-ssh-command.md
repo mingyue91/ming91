@@ -13,6 +13,9 @@ docs:
   - title: "OpenSSH 官方文档"
     url: "https://man.openbsd.org/ssh.1"
     desc: "OpenSSH 的 ssh 命令完整说明"
+series: ["Linux网络与远程"]
+series_weight: 6
+
 ---
 
 `ssh`（Secure Shell）是**远程登录服务器**的标准工具——加密连接、安全地在远程机器上执行命令。它是 Linux 运维最核心的技能，几乎一切远程操作都从 `ssh` 开始。

@@ -13,6 +13,9 @@ docs:
   - title: "GNU coreutils 手册 · wc"
     url: "https://www.gnu.org/software/coreutils/manual/coreutils.html#wc-invocation"
     desc: "GNU wc 的完整官方文档，全部选项的权威说明"
+series: ["Linux文本处理"]
+series_weight: 4
+
 ---
 
 `wc`（word count）用来**统计文本的行数、单词数、字节数、字符数**。日常最常用的就是 `wc -l` **统计行数**——数文件有多少行、日志有多少条、进程有多少个，都靠它。

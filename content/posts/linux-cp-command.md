@@ -13,6 +13,9 @@ docs:
   - title: "GNU coreutils · cp"
     url: "https://www.gnu.org/software/coreutils/manual/coreutils.html#cp-invocation"
     desc: "GNU coreutils 官方手册中 cp 的章节说明"
+series: ["Linux文件与目录操作"]
+series_weight: 7
+
 ---
 
 `cp`（copy）用来复制文件或目录。它是最基础的文件操作命令之一。

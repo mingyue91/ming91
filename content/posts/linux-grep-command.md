@@ -13,6 +13,9 @@ docs:
   - title: "GNU grep 官方手册"
     url: "https://www.gnu.org/software/grep/manual/grep.html"
     desc: "GNU grep 的完整官方文档，正则表达式与全部选项的权威说明"
+series: ["Linux文本处理"]
+series_weight: 3
+
 ---
 
 `grep`（global regular expression print）在文件或输入流中搜索**匹配某模式**的行，并把匹配的行打印出来。它是 Linux 里最常用的文本搜索工具，看日志、查配置、找代码都离不开它。

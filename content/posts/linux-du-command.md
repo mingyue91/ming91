@@ -13,6 +13,9 @@ docs:
   - title: "GNU coreutils · du"
     url: "https://www.gnu.org/software/coreutils/manual/coreutils.html#du-invocation"
     desc: "GNU coreutils 官方手册中 du 的章节说明"
+series: ["Linux文件与目录操作"]
+series_weight: 13
+
 ---
 
 `du`（disk usage）统计**目录或文件**占用的磁盘空间。磁盘满了，先用 `df` 定位是哪个分区满，再用 `du` 找出到底是谁占的空间。

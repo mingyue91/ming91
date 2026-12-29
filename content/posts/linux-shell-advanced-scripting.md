@@ -16,6 +16,9 @@ docs:
   - title: "Bash 手册 · set 内建命令"
     url: "https://www.gnu.org/software/bash/manual/html_node/The-Set-Builtin.html"
     desc: "set -e、set -u、set -x 等脚本健壮性选项的权威说明"
+series: ["Shell编程"]
+series_weight: 2
+
 ---
 
 已经会写流程控制了？那说明你能让脚本「跑起来」了。但从「能跑」到「敢在生产环境里跑」，中间还隔着一段路：**健壮性**。

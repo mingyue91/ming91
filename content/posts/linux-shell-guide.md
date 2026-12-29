@@ -16,6 +16,9 @@ docs:
   - title: "Bash 手册 · 循环结构（Looping Constructs）"
     url: "https://www.gnu.org/software/bash/manual/html_node/Looping-Constructs.html"
     desc: "for、while、until、select 等循环结构的权威定义"
+series: ["Shell编程"]
+series_weight: 1
+
 ---
 
 # Shell 编程完全指南

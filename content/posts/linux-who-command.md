@@ -10,6 +10,9 @@ docs:
   - title: "who(1) 手册页"
     url: "https://man7.org/linux/man-pages/man1/who.1.html"
     desc: "who 命令的官方 man 手册页"
+series: ["Linux用户与权限"]
+series_weight: 10
+
 ---
 
 `who` 用于**查看当前有哪些用户登录了这台机器**——谁、从哪来、什么时候来的、占用哪个终端。它是服务器安全检查的常用命令（有没有可疑登录）。

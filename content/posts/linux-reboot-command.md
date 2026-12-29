@@ -13,6 +13,9 @@ docs:
   - title: "systemd systemctl 手册"
     url: "https://www.freedesktop.org/software/systemd/man/systemctl.html"
     desc: "现代 Linux 推荐用 systemctl reboot 重启，权威说明见 systemctl 手册"
+series: ["Linux系统与进程"]
+series_weight: 8
+
 ---
 
 `reboot` 用来**重启系统**。它是 `shutdown` 系列命令之一，底层现在大多交给 systemd 完成。日常重启服务器时，它是最直接的命令。

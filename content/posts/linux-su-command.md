@@ -10,6 +10,9 @@ docs:
   - title: "su(1) 手册页"
     url: "https://man7.org/linux/man-pages/man1/su.1.html"
     desc: "su 命令的官方 man 手册页"
+series: ["Linux用户与权限"]
+series_weight: 6
+
 ---
 
 `su`（switch user）用于**切换用户身份**。默认不带参数是切换到 root，也可以切换到任意指定用户。它是比 `sudo` 更老、更「彻底」的提权方式。

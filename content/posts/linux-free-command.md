@@ -13,6 +13,9 @@ docs:
   - title: "procps-ng 项目"
     url: "https://gitlab.com/procps-ng/procps"
     desc: "free 所属的 procps-ng 工具集"
+series: ["Linux系统与进程"]
+series_weight: 5
+
 ---
 
 `free` 用来**查看系统内存（RAM）和交换分区（swap）的使用情况**。服务器变慢、怀疑内存不够时，它是第一个要敲的命令。

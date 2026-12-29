@@ -13,6 +13,9 @@ docs:
   - title: "GNU coreutils · mv"
     url: "https://www.gnu.org/software/coreutils/manual/coreutils.html#mv-invocation"
     desc: "GNU coreutils 官方手册中 mv 的章节说明"
+series: ["Linux文件与目录操作"]
+series_weight: 8
+
 ---
 
 `mv`（move）用来移动文件，同时兼任「重命名」——因为移动和改名在 Linux 里本质是同一件事：改变文件的路径。

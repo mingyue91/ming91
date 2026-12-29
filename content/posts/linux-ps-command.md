@@ -13,6 +13,9 @@ docs:
   - title: "procps-ng 官方仓库"
     url: "https://gitlab.com/procps-ng/procps"
     desc: "ps 所属的 procps-ng 项目源码与文档"
+series: ["Linux系统与进程"]
+series_weight: 7
+
 ---
 
 `ps`（process status）查看系统当前运行的**进程**。它是排查「系统在跑什么、哪个进程占资源、进程卡没卡」的核心命令。

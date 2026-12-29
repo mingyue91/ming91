@@ -10,6 +10,9 @@ docs:
   - title: "ping(8) 手册页"
     url: "https://man7.org/linux/man-pages/man8/ping.8.html"
     desc: "ping 命令的官方 man 手册页"
+series: ["Linux网络与远程"]
+series_weight: 1
+
 ---
 
 `ping` 是**测试网络连通性**最基础的工具——向目标主机发一个探测包，看对方是否回应，从而判断「网络通不通、延迟多少、丢包率如何」。

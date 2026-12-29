@@ -13,6 +13,9 @@ docs:
   - title: "GNU coreutils · date"
     url: "https://www.gnu.org/software/coreutils/manual/coreutils.html#date-invocation"
     desc: "GNU coreutils 官方手册中 date 的章节说明"
+series: ["Linux系统与进程"]
+series_weight: 3
+
 ---
 
 `date` 查看或设置系统的**日期和时间**。最常用的是自定义格式输出时间——脚本里生成时间戳、日志文件名都靠它。

@@ -13,6 +13,9 @@ docs:
   - title: "GNU wget 手册"
     url: "https://www.gnu.org/software/wget/manual/wget.html"
     desc: "GNU wget 官方完整说明"
+series: ["Linux网络与远程"]
+series_weight: 5
+
 ---
 
 `wget` 是**专注于下载文件**的命令行工具——下载单个文件、批量下载、断点续传、后台下载、甚至递归抓取整个网站。和 `curl` 相比，它更「专」于下载这件事。

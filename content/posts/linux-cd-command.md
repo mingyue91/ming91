@@ -13,6 +13,9 @@ docs:
   - title: "Bash 手册 · 内建命令"
     url: "https://www.gnu.org/software/bash/manual/html_node/Bourne-Shell-Builtins.html"
     desc: "Bash 官方手册，cd 是 shell 内建命令（Builtin）的说明"
+series: ["Linux文件与目录操作"]
+series_weight: 2
+
 ---
 
 `cd`（change directory）用来切换当前所在目录。它虽然简单，却是理解「路径」和「shell 内建命令」这两个核心概念的入口。

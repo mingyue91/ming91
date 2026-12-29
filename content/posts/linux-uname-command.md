@@ -13,6 +13,9 @@ docs:
   - title: "GNU coreutils · uname"
     url: "https://www.gnu.org/software/coreutils/manual/coreutils.html#uname-invocation"
     desc: "GNU coreutils 官方手册中 uname 的章节说明"
+series: ["Linux系统与进程"]
+series_weight: 2
+
 ---
 
 `uname`（unix name）查看**系统与内核**信息：内核版本、系统名、硬件架构等。排查兼容性问题、确认服务器配置时，第一件事往往就是 `uname`。

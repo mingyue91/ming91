@@ -10,6 +10,9 @@ docs:
   - title: "passwd(1) 手册页"
     url: "https://man7.org/linux/man-pages/man1/passwd.1.html"
     desc: "passwd 命令的官方 man 手册页，完整参数列表"
+series: ["Linux用户与权限"]
+series_weight: 4
+
 ---
 
 `passwd` 用于**修改用户的登录密码**。普通用户用它改自己的密码，root 用它改任何人的密码，还能配合一系列参数做密码管理（锁定、过期、策略等）。

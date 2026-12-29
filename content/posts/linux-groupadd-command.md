@@ -10,6 +10,9 @@ docs:
   - title: "groupadd(8) 手册页"
     url: "https://man7.org/linux/man-pages/man8/groupadd.8.html"
     desc: "groupadd 命令的官方 man 手册页"
+series: ["Linux用户与权限"]
+series_weight: 5
+
 ---
 
 `groupadd` 用于**创建用户组**。Linux 的权限模型里，除了「属主」还有「属组」——把一个文件共享给一组人，靠的就是组。创建组是用户管理的基础操作之一。

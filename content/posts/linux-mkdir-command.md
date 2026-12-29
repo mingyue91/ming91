@@ -13,6 +13,9 @@ docs:
   - title: "GNU coreutils · mkdir"
     url: "https://www.gnu.org/software/coreutils/manual/coreutils.html#mkdir-invocation"
     desc: "GNU coreutils 官方手册中 mkdir 的章节说明"
+series: ["Linux文件与目录操作"]
+series_weight: 4
+
 ---
 
 `mkdir`（make directory）用来创建目录（文件夹）。它是组织文件、搭项目结构的基础命令。

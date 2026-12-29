@@ -13,6 +13,9 @@ docs:
   - title: "DNF 官方文档"
     url: "https://dnf.readthedocs.io/"
     desc: "DNF 项目官方文档，含各子命令详细说明"
+series: ["Linux软件包与存储"]
+series_weight: 1
+
 ---
 
 `dnf`（Dandified YUM）是 CentOS 8 / 9 及 RHEL 8 / 9 的默认软件包管理器，可以理解为「Linux 的应用商店」：用一条命令就能安装、升级、卸载、搜索软件。

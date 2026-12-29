@@ -13,6 +13,9 @@ docs:
   - title: "hostnamectl · systemd 手册"
     url: "https://www.freedesktop.org/software/systemd/man/latest/hostnamectl.html"
     desc: "systemd 下管理主机名的推荐工具 hostnamectl 的官方说明"
+series: ["Linux系统与进程"]
+series_weight: 1
+
 ---
 
 `hostname` 查看或设置系统的**主机名**（hostname）。主机名是这台机器在网络上的「名字」，在多台服务器之间操作时，先确认主机名能避免「操作错机器」的悲剧。

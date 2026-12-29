@@ -13,6 +13,9 @@ docs:
   - title: "man-db 官方主页"
     url: "https://man-db.nongnu.org/"
     desc: "man 命令所属的 man-db 项目主页"
+series: ["Linux文件与目录操作"]
+series_weight: 15
+
 ---
 
 `man`（manual）查看命令的**帮助手册**。它是 Linux 最权威、最完整的文档来源——遇到任何命令不会用，第一反应就该是 `man`。

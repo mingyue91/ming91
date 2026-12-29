@@ -13,6 +13,9 @@ docs:
   - title: "GNU findutils · find"
     url: "https://www.gnu.org/software/findutils/manual/find.html"
     desc: "GNU findutils 官方手册中 find 的完整说明"
+series: ["Linux文件与目录操作"]
+series_weight: 10
+
 ---
 
 `find` 是 Linux 里**最强力的文件查找工具**——按名称、类型、大小、时间、权限等几乎任意条件定位文件，还能对找到的结果执行操作。它是 `ls`（只能列一个目录）的强力进阶版，能递归搜索整个目录树。

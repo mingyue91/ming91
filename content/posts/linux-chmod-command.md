@@ -13,6 +13,9 @@ docs:
   - title: "GNU coreutils · chmod"
     url: "https://www.gnu.org/software/coreutils/manual/coreutils.html#chmod-invocation"
     desc: "GNU coreutils 官方手册中 chmod 的章节说明"
+series: ["Linux用户与权限"]
+series_weight: 11
+
 ---
 
 `chmod`（change mode）用来修改文件或目录的**权限**。Linux 的权限体系是安全的基础，`chmod` 是入门必学、也最常用错的命令之一。

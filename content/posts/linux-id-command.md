@@ -10,6 +10,9 @@ docs:
   - title: "id(1) 手册页"
     url: "https://man7.org/linux/man-pages/man1/id.1.html"
     desc: "id 命令的官方 man 手册页"
+series: ["Linux用户与权限"]
+series_weight: 9
+
 ---
 
 `id` 用于**查看用户和组的身份信息**——用户 ID（UID）、组 ID（GID）、以及用户所属的所有组。它是排查「权限为什么不对」「我到底属于哪些组」的第一工具。

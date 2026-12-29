@@ -13,6 +13,9 @@ docs:
   - title: "DNF 官方文档"
     url: "https://dnf.readthedocs.io/"
     desc: "yum 的后继者 DNF 官方文档，两者语法兼容"
+series: ["Linux软件包与存储"]
+series_weight: 2
+
 ---
 
 `yum`（Yellowdog Updater, Modified）是 Red Hat 系发行版（CentOS、RHEL、Fedora 早期）长期使用的软件包管理器。从 2003 年诞生到 CentOS 7 时代，它一直是装软件的标准工具。

@@ -10,6 +10,9 @@ docs:
   - title: "ss(8) 手册页"
     url: "https://man7.org/linux/man-pages/man8/ss.8.html"
     desc: "ss 命令的官方 man 手册页"
+series: ["Linux网络与远程"]
+series_weight: 3
+
 ---
 
 `ss`（socket statistics）用于**查看网络连接和监听端口**——哪些端口在监听、有哪些 TCP/UDP 连接、连接状态如何。它是 `netstat` 的现代替代品，速度更快、信息更全。

@@ -16,6 +16,9 @@ docs:
   - title: "mount(8) 手册页"
     url: "https://man7.org/linux/man-pages/man8/mount.8.html"
     desc: "mount 挂载命令的官方 man 手册页"
+series: ["Linux软件包与存储"]
+series_weight: 4
+
 ---
 
 给服务器加了一块新硬盘，怎么让它能被系统用起来？这篇用**大白话 + 类比**，把「为什么要做、每一步在干嘛、命令怎么敲」讲清楚，读完你就能独立完成一次磁盘分区。

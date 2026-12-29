@@ -13,6 +13,9 @@ docs:
   - title: "GNU coreutils · tail"
     url: "https://www.gnu.org/software/coreutils/manual/coreutils.html#tail-invocation"
     desc: "GNU coreutils 官方手册中 tail 的章节说明"
+series: ["Linux文本处理"]
+series_weight: 2
+
 ---
 
 `tail` 输出文件的**结尾部分**（默认后 10 行）。它最出名的用法是 `tail -f`——实时追踪日志，运维看日志的标配命令。

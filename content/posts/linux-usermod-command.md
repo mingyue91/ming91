@@ -13,6 +13,9 @@ docs:
   - title: "shadow-utils 项目"
     url: "https://github.com/shadow-maint/shadow"
     desc: "usermod 所属的 shadow 工具集"
+series: ["Linux用户与权限"]
+series_weight: 2
+
 ---
 
 `usermod` 用来**修改已存在用户账号的各种属性**——改家目录、改登录 shell、改所属组、锁定账号等。和 `useradd`（创建）配套，是用户管理的两个核心命令。

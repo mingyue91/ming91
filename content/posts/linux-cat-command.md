@@ -13,6 +13,9 @@ docs:
   - title: "GNU coreutils · cat"
     url: "https://www.gnu.org/software/coreutils/manual/coreutils.html#cat-invocation"
     desc: "GNU coreutils 官方手册中 cat 的章节说明"
+series: ["Linux文件与目录操作"]
+series_weight: 6
+
 ---
 
 `cat`（concatenate，拼接）用来查看文件内容、把多个文件拼在一起输出。它是 Linux 里最常用的「看文件」命令之一。

@@ -13,6 +13,9 @@ docs:
   - title: "RPM 官方文档"
     url: "https://rpm.org/"
     desc: "RPM Package Manager 官方网站"
+series: ["Linux软件包与存储"]
+series_weight: 3
+
 ---
 
 `rpm`（RPM Package Manager）是 RedHat/CentOS 系**最底层的软件包管理工具**——直接操作 `.rpm` 安装包，负责安装、卸载、查询、校验单个软件包。`dnf`/`yum` 其实是**建立在 rpm 之上**的更高层工具。
