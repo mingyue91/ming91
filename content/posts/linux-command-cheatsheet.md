@@ -127,7 +127,7 @@ Shell（Bash）自己带了一批「内置命令」，它们不是磁盘上的�
 | `passwd` | {{< todo >}} | [passwd(1)](https://man7.org/linux/man-pages/man1/passwd.1.html) | [shadow](https://github.com/shadow-maint/shadow) |
 | `groupadd` | {{< todo >}} | [groupadd(8)](https://man7.org/linux/man-pages/man8/groupadd.8.html) | [shadow](https://github.com/shadow-maint/shadow) |
 | `su` | {{< todo >}} | [su(1)](https://man7.org/linux/man-pages/man1/su.1.html) | [util-linux](https://www.kernel.org/pub/linux/utils/util-linux/) |
-| `sudo` | {{< todo >}} | [sudo(8)](https://man7.org/linux/man-pages/man8/sudo.8.html) | [sudo.ws](https://www.sudo.ws/) |
+| `sudo` | [本站详解]({{< ref "linux-sudo-command" >}}) | [sudo(8)](https://man7.org/linux/man-pages/man8/sudo.8.html) | [sudo.ws](https://www.sudo.ws/) |
 | `whoami` | {{< todo >}} | [whoami(1)](https://man7.org/linux/man-pages/man1/whoami.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#whoami-invocation) |
 | `id` | {{< todo >}} | [id(1)](https://man7.org/linux/man-pages/man1/id.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#id-invocation) |
 | `who` | {{< todo >}} | [who(1)](https://man7.org/linux/man-pages/man1/who.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#who-invocation) |
