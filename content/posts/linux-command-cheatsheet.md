@@ -124,13 +124,13 @@ Shell（Bash）自己带了一批「内置命令」，它们不是磁盘上的�
 | `useradd` | [本站详解]({{< ref "linux-useradd-command" >}}) | [useradd(8)](https://man7.org/linux/man-pages/man8/useradd.8.html) | [shadow](https://github.com/shadow-maint/shadow) |
 | `usermod` | [本站详解]({{< ref "linux-usermod-command" >}}) | [usermod(8)](https://man7.org/linux/man-pages/man8/usermod.8.html) | [shadow](https://github.com/shadow-maint/shadow) |
 | `userdel` | [本站详解]({{< ref "linux-userdel-command" >}}) | [userdel(8)](https://man7.org/linux/man-pages/man8/userdel.8.html) | [shadow](https://github.com/shadow-maint/shadow) |
-| `passwd` | {{< todo >}} | [passwd(1)](https://man7.org/linux/man-pages/man1/passwd.1.html) | [shadow](https://github.com/shadow-maint/shadow) |
-| `groupadd` | {{< todo >}} | [groupadd(8)](https://man7.org/linux/man-pages/man8/groupadd.8.html) | [shadow](https://github.com/shadow-maint/shadow) |
-| `su` | {{< todo >}} | [su(1)](https://man7.org/linux/man-pages/man1/su.1.html) | [util-linux](https://www.kernel.org/pub/linux/utils/util-linux/) |
+| `passwd` | [本站详解]({{< ref "linux-passwd-command" >}}) | [passwd(1)](https://man7.org/linux/man-pages/man1/passwd.1.html) | [shadow](https://github.com/shadow-maint/shadow) |
+| `groupadd` | [本站详解]({{< ref "linux-groupadd-command" >}}) | [groupadd(8)](https://man7.org/linux/man-pages/man8/groupadd.8.html) | [shadow](https://github.com/shadow-maint/shadow) |
+| `su` | [本站详解]({{< ref "linux-su-command" >}}) | [su(1)](https://man7.org/linux/man-pages/man1/su.1.html) | [util-linux](https://www.kernel.org/pub/linux/utils/util-linux/) |
 | `sudo` | [本站详解]({{< ref "linux-sudo-command" >}}) | [sudo(8)](https://man7.org/linux/man-pages/man8/sudo.8.html) | [sudo.ws](https://www.sudo.ws/) |
-| `whoami` | {{< todo >}} | [whoami(1)](https://man7.org/linux/man-pages/man1/whoami.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#whoami-invocation) |
-| `id` | {{< todo >}} | [id(1)](https://man7.org/linux/man-pages/man1/id.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#id-invocation) |
-| `who` | {{< todo >}} | [who(1)](https://man7.org/linux/man-pages/man1/who.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#who-invocation) |
+| `whoami` | [本站详解]({{< ref "linux-whoami-command" >}}) | [whoami(1)](https://man7.org/linux/man-pages/man1/whoami.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#whoami-invocation) |
+| `id` | [本站详解]({{< ref "linux-id-command" >}}) | [id(1)](https://man7.org/linux/man-pages/man1/id.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#id-invocation) |
+| `who` | [本站详解]({{< ref "linux-who-command" >}}) | [who(1)](https://man7.org/linux/man-pages/man1/who.1.html) | [GNU](https://www.gnu.org/software/coreutils/manual/coreutils.html#who-invocation) |
 
 ---
 
